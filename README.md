@@ -43,3 +43,15 @@ Use the pinned December 2026 snapshot specified in configs/linkage.json. Run the
     .venv/Scripts/python -m unittest discover -s tests
 
 On Windows, src.benchmark runs all three research stages with process memory measurement. Rebuilding overwrites generated research files. Archive any separately completed reviewer work outside this tree. Keep data/linkage private, including keys. Only blinded packets go to reviewers. The data/point_in_time feature allowlist is empty. No independent validation has occurred.
+
+## Phase 2B
+
+See the [feasibility decision](reports/phase_2b_feasibility_report.md) and [pilot log](reports/validation_pilot_summary.md). Phase 2A outputs are frozen. Do not rebuild them over existing work. Use the pinned release and original data/linkage files.
+
+    .venv/Scripts/python -m src.pilot
+    .venv/Scripts/python -m src.check_pilot
+    .venv/Scripts/python -m unittest discover -s tests
+
+These commands rerun development comparisons and blinded selection only. The original search results and leads.json remain local. The workbook generator requires the optional requirements-review.txt dependency and local leads.json containing case, url, date and note entries from the pilot log. Run python -m src.review_book in that environment. It refuses to overwrite a review copy. Never publish keys, private working files or completed reviews.
+
+See [local monthly refresh](docs/snapshot_versioning.md) for the manually executed snapshot commands. No scheduled work, trained models or production labels.

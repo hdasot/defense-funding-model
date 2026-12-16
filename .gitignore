@@ -22,3 +22,4 @@ artifacts/
 *.pkl
 *.joblib
 .ipynb_checkpoints/
+*.xlsx

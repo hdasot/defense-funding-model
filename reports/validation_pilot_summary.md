@@ -1,0 +1,26 @@
+# Development pilot | December 16, 2026
+
+Automated documentary triage only. No independent human decisions. All 50 cases need review. This purposive design cannot estimate population accuracy.
+
+Seed 20261216. Exclude Phase 2A validation project and pair offsets and all parents of reserved Phase II offsets. Use only the remaining development population. Sample without repeated award offsets in order of 10 Phase 2A strong Air Force, 10 strong Navy (both within 24 months), 10 Army A-only, five ambiguous with tracking continuity, five tracking pairs with changed titles or names, ten with no Phase 2A retrieval. Prefer distinct topics, name disagreement for changed cases and an incomplete identifier pair for no retrieval. Strata assignments are exclusive, attributes can overlap. FY2011–22, 48 topic codes, six busy-recipient cases, 12 missing at least one screened Phase I identifier. Topic diversity is a proxy, not validated subject coverage. Selection and linkage comparison took 5.55 seconds locally. External search elapsed time was not instrumented.
+
+Search pass one used proposed PIID with and without separators or company/topic for projects. Pass two used project title and firm. Additional searches used abbreviated company roots and shorter titles for the ten projects and four selected pairs. Local query and result URL logs are in data/2b/search_*.json. Indexed government material is incomplete. Local REST access failed on DNS. Negative searches do not exclude private, unindexed or late records.
+
+|Case|Evidence date or period|Evidence summary|
+|---|---|---|
+|R08|[2019-10-02 start](https://www.usaspending.gov/award/CONT_AWD_W56HZV20C0003_9700_-NONE-_-NONE-)|Army PIID and Creare agree. Parent identifier is blank.|
+|R09|[FY2016 audit](https://ohioauditor.gov/auditsearch/Reports/2016/University_of_Cincinnati_16-Hamilton.pdf#page=71)|University expenditure schedule cites General Nano and the Navy contract. No predecessor identified.|
+|R31|[Undated listing](https://www.afrl.af.mil/Portals/90/Documents/SB/AFRL_Active_OTSB-SB_Contracts.pdf?ver=0Nqv4Y75fMtqdXzHORfaiA%3D%3D#page=37)|AFRL lists the proposed contract and LR Technologies. No predecessor stated.|
+|R33|[FY2020 report](https://www.onr.navy.mil/media/document/directed-energy-weapons-dew-high-power-microwave-hpm-61-programs-fy20-annual-report#page=186)|ONR names Great Lakes Crystal and the Phase I contract. Subsequent funding remains open.|
+|R42|[Summer 2019](https://www.navysbir.com/docs/Transitions_Summer_2019.pdf#page=14)|Navy publication lists FIRST RF and the topic title. No explicit contract chain.|
+|R49|[FY2023 report](https://www.onr.navy.mil/media/document/directed-energy-weapons-dew-high-power-microwave-hpm-61-62-and-sbir-programs-fy23#page=216)|ONR identifies the Phase II contract, matching company and project title. No Phase I contract cited here.|
+
+Six useful leads from five source families, including two ONR reports. Five point to contracts and one only to company/topic. Dates above identify document periods or contract events, never inferred publication dates. The local leads.json preserves summaries and URLs. R49 links a generic Phase II title back to the research subject and company but does not explicitly identify the Phase I contract. R33 supports Phase I only. R42 could reflect an agency portfolio listing. R09 is indirect expenditure evidence. No pair independently documented or contradicted under the two-contract standard. Six supporting but inconclusive cases and 44 with no usable independent evidence located in this search. Zero resolved negatives.
+
+The secondary search compared development Phase II records across all branches beyond 36 months, including undated rows, by either ID, normalized company, topic, PI or cited contract. No new defensible link emerged. R14 surfaced at least two identical generic titles at other firms. R22 surfaced a similar title at another firm. These are two false-match hazards for relaxed rules, not established errors in proposed pairs. R38 surfaced a same-company undated candidate with different topic and no title overlap. Check it as one weak missed-link lead, not a verified miss. No independently demonstrated false or missed relationship. Name-variant coverage is limited to normalization, shared identifiers and shortened search terms. No exhaustive legal successor search.
+
+## Review plan
+
+Give only phase_2b_validation_review.xlsx to the reviewer. Keep data/2b/key.json and this summary separate. The two tabs hide algorithm decisions. Documentary leads may anchor judgment, so seek additional evidence first. Record links, actual signed dates, first versus sequential award and unresolved issues. Search other branches and earlier/later notices. Never treat search failure as rejection. A second reviewer should resolve contested cases before using them as reference data.
+
+Start with the ten project searches and six lead-bearing cases (15 unique). Allow 15–25 minutes each, roughly 4–6¼ hours, or 12½–21 hours for all 50 solo. These are planning allowances. Track actual time. If explicit chains can be found, next use 30 fresh development cases, ten per branch including difficult nonretrievals. Stop expansion if the records still cannot resolve parentage. The large validation holdout remains reserved.

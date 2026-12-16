@@ -18,3 +18,7 @@ Give reviewers only the corresponding *_blind.parquet file. Cases include public
 4. Two reviewers work independently. Lock their decisions and send disagreements to a third adjudicator. Preserve unresolved status when evidence is inadequate.
 
 Estimate precision among strong edges as a weighted ratio of corroborated strong edges to adjudicable strong edges. Estimate project retrieval recall among independently established qualifying first transitions as the weighted fraction whose correct edge was retrieved. Repeat for strong classification and for 24 versus 36 months. Report unresolved fractions and best/worst bounds, excluding unresolved cases only in explicitly conditional estimates. Use stratified survey ratio intervals with finite population corrections and a firm-cluster bootstrap sensitivity preserving weights and all sampled projects per company. Collapse singleton variance strata only under a prespecified adjacent-era rule. Report sparse cells without spurious certainty. Weight any supplemental probability draws separately. The frames overlap and must never be pooled as independent samples.
+
+## Phase 2B update
+
+The large review design remains reserved. Use the [50-case development pilot](../reports/validation_pilot_summary.md) for feasibility only. Keep its decision key and documentary notes separate from reviewer judgments.

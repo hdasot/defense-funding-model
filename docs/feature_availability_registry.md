@@ -21,3 +21,18 @@
 |TF-IDF, encodings, imputed and scaled values|H|After fitting on approved past training vintages|Conditional, high|Fit per training fold, never reuse linkage vocabulary|
 
 Unknown availability requires verification. Conditional means a candidate for future approval, never a current permission. Reject unknown columns, invalid timestamps, missing provenance and unrestricted retrospective joins.
+
+## Phase 2B addendum
+
+Active allowlist stays empty. A denotes signed award origin and B denotes first observed incident release. Verified at retrieval does not establish historical availability. See [origin assessment](prediction_timestamp_assessment.md).
+
+|Candidate|A|B|Guard|
+|---|---|---|---|
+|Year and fiscal quarter|Conditional on original signed event|Verified from prospective observation clock|Specify which clock. Use federal FY and retain vintage.|
+|Branch, solicitation, program rules and topic|Conditional on prior dated call and public award association|Conditional on frozen entry|The Navy N112-149 archive supplies a topic example, not the award link.|
+|Title and abstract|Insufficient historical evidence|Conditional on first-seen version|Exclude later edits and fit representations only within training history.|
+|Initial amount|Insufficient evidence|Conditional only with original instrument|Prohibit final or revised sums.|
+|Company age|Insufficient evidence|Insufficient evidence|Require dated legal formation and continuity.|
+|Prior Phase I and II, topic activity, company frequency|Retrospective only here|Conditional after prospective accumulation|Cut off by first public date, track left truncation and freeze company identity.|
+|Company and branch conversion rates|Retrospective only|Retrospective until mature labels verified|Prohibit incomplete histories or future linkage.|
+|Backfilled IDs, match decisions and later profiles|Prohibited|Prohibited|Keep separate from feature projection.|
