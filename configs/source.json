@@ -1,0 +1,1 @@
+{"url":"https://data.www.sbir.gov/mod_awarddatapublic/award_data.csv","raw":"data/raw","output":"data/interim","agencies":["department of defense","department of war","dod","dow"],"horizons":[12,18,24,30,36],"audit_end":"2022-12-31"}
