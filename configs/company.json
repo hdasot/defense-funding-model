@@ -1,0 +1,14 @@
+{
+  "version": "2c.1",
+  "history_start": "2004-01-01",
+  "origin_start": "2011-01-01",
+  "coverage_cap": "2025-09-30",
+  "lookback_years": 7,
+  "horizon": 24,
+  "buffer": 6,
+  "buffers": [0, 3, 6, 12],
+  "delays": [0, 3, 6],
+  "horizons": [12, 18, 24, 30, 36],
+  "validation": ["2017-01-01", "2018-12-31"],
+  "test": ["2021-07-01", "2023-03-31"]
+}

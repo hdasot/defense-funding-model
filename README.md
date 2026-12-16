@@ -1,8 +1,21 @@
 # Defense Funding Model
 
-Estimate the probability that an individual Defense SBIR Phase I project receives its first corresponding Phase II award within 24 calendar months. The prediction time is the Phase I award date. The [feasibility report](reports/data_feasibility_report.md) explains why performance dates are only provisional proxies.
+Estimate the probability that a company receiving Defense SBIR Phase I funding has any subsequent publicly recorded standard Defense SBIR Phase II award within 24 calendar months. The company can receive the award through any component or project. A funding event does not establish commercial success.
 
-**Phase 1 · Research only.** Historical ingestion, quality profiling and candidate diagnostics work locally. No validated outcome labels, trained models, scheduled jobs or public predictions exist.
+**Phase 2C | Historical research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. No trained models, public scores, live validation or schedules exist.
+
+The original project-level extension required proving specific predecessor relationships that public documents rarely identified. Preserve the [original feasibility assessment](reports/data_feasibility_report.md) and earlier matching work for research. Those screens are not needed to build the current target.
+
+## Current company-level workflow
+
+From this directory with the pinned Phase 1 files already present, verify the saved research release without rebuilding it.
+
+    .venv/Scripts/python -m src.verify_company
+    .venv/Scripts/python -m unittest discover -s tests
+
+For a fresh build after pinned ingestion use python -m src.build_company. The build writes versioned local Parquet tables and summary.json under data/processed/2c.1/<snapshot hash>. It replaces derived tables for that version. Use a new version in configs/company.json before changing rules. The matching and pilot commands below are historical references only.
+
+The [rules](docs/company_outcome_methodology.md), [population](docs/modeling_population.md), [dictionary](docs/company_level_data_dictionary.md), [evaluation plan](docs/temporal_evaluation_design.md) and [product definition](docs/prediction_product_definition.md) define scope. After each future manual release registration, run python -m src.forecast_origin before the next release. It stages review candidates from the current release only and ignores the seed. It never generates predictions.
 
 ## Reproduce on Windows with Python 3.12
 
