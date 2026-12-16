@@ -1,0 +1,61 @@
+{
+  "version": "3a.1",
+  "delays": [
+    0,
+    1,
+    3,
+    6
+  ],
+  "windows": [
+    6,
+    12,
+    24,
+    36,
+    60
+  ],
+  "half_lives": [
+    6,
+    12,
+    24,
+    36
+  ],
+  "active": [
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "F4"
+  ],
+  "families": {
+    "F0": "calendar and experience",
+    "F1": "funding and volume",
+    "F2": "timing decay and momentum",
+    "F3": "variability",
+    "F4": "component exposure",
+    "F5": "deferred topic taxonomy",
+    "F6": "reserved government",
+    "F7": "reserved macro",
+    "F8": "reserved geopolitical and supply chain"
+  },
+  "baseline": [
+    "month_sin",
+    "month_cos",
+    "trend_month",
+    "prior_ii",
+    "trigger_n",
+    "ii_n",
+    "direct_n",
+    "last_i_days",
+    "last_ii_days",
+    "n_12",
+    "delta_n",
+    "branch_n",
+    "origin_share",
+    "count_hhi",
+    "delta_ii",
+    "ii_share"
+  ],
+  "operational": [],
+  "correlation": 0.95,
+  "dominance": 0.99
+}

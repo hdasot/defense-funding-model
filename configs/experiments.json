@@ -1,0 +1,43 @@
+{
+  "version": "3a.1",
+  "panels": [
+    "baseline",
+    "F0+F1",
+    "F0+F1+F2",
+    "F0+F1+F2+F3",
+    "F0+F1+F2+F3+F4"
+  ],
+  "models": [
+    "historical prevalence",
+    "regularized logistic",
+    "elastic net logistic",
+    "random forest",
+    "XGBoost",
+    "LightGBM",
+    "GAM"
+  ],
+  "metrics": [
+    "Brier",
+    "log loss",
+    "ROC-AUC",
+    "PR-AUC",
+    "calibration",
+    "precision@K",
+    "lift@K"
+  ],
+  "cost": [
+    "training_s",
+    "feature_s",
+    "latency_ms_p50",
+    "latency_ms_p95",
+    "latency_ms_p99",
+    "rows_s",
+    "peak_RAM_MiB",
+    "CPU_pct",
+    "serialized_bytes",
+    "end_to_end_s"
+  ],
+  "split": "2c.1",
+  "comparison": "identical IDs within each temporal fold and delay",
+  "seed": 16122026
+}

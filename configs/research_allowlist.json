@@ -1,0 +1,7 @@
+{
+ "F0":"month_sin month_cos trend_month fiscal_q fiscal_remaining trigger_n prior_ii",
+ "F1":"i_n ii_n direct_n n usd i_usd ii_usd mean_usd median_usd min_usd max_usd ii_share ii_usd_share active_fy active_months active_quarters n_6 usd_6 n_12 usd_12 n_24 usd_24 n_36 usd_36 n_60 usd_60",
+ "F2":"tenure_days gap_mean gap_median gap_sd gap_max last_i_days last_ii_days first_ii_days last_any_days first_any_days decay_n_6 decay_ii_6 decay_i_6 decay_usd_6 decay_n_12 decay_ii_12 decay_i_12 decay_usd_12 decay_origin_usd_12 decay_n_24 decay_ii_24 decay_i_24 decay_usd_24 decay_n_36 decay_ii_36 decay_i_36 decay_usd_36 delta_n delta_ii delta_usd delta_log_usd recent_usd_share annual_ratio accel_n accel_usd annual_n annual_ii",
+ "F3":"sd_usd mad_usd iqr_usd cv_usd i_sd_usd ii_sd_usd quarter_sd_usd inactive_q_share",
+ "F4":"branch_n count_hhi count_maxshare usd_hhi usd_maxshare origin_share origin_new origin_usd count_hhi_24 usd_hhi_24 hhi_shift"
+}
