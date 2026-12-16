@@ -30,3 +30,16 @@ Paths, aliases, candidate cutoff and comparison horizons live in configs/source.
 After linkage validation, add separate matching, point-in-time features, models and evaluation modules under src. Future outputs include event time, conditional amount, expected dollars, explanations and comparable cohorts. A static Next.js site could serve monthly precomputed estimates. Keep quarterly retraining separate from publishing.
 
 At each session close run tests, inspect git status and staged diff, check ignored data and credentials, commit verified changes, push main and verify the remote SHA. Record any failed synchronization explicitly.
+
+## Phase 2A
+
+Read the [linkage findings](reports/phase_2a_linkage_report.md), [identity rules](docs/entity_resolution_methodology.md), [pair rules](docs/project_linkage_methodology.md), [temporal safeguards](docs/temporal_integrity.md), [feature registry](docs/feature_availability_registry.md) and [independent review plan](docs/independent_validation_plan.md).
+
+Use the pinned December 2026 snapshot specified in configs/linkage.json. Run the following from the repository root after Phase 1 ingestion.
+
+    .venv/Scripts/python -m src.run_linkage
+    .venv/Scripts/python -m src.research
+    .venv/Scripts/python -m src.diagnostics
+    .venv/Scripts/python -m unittest discover -s tests
+
+On Windows, src.benchmark runs all three research stages with process memory measurement. Rebuilding overwrites generated research files. Archive any separately completed reviewer work outside this tree. Keep data/linkage private, including keys. Only blinded packets go to reviewers. The data/point_in_time feature allowlist is empty. No independent validation has occurred.

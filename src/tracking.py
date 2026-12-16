@@ -7,7 +7,8 @@ import pyarrow.parquet as pq
 from .audit import ident, norm, limit, CFG, date
 
 
-def audit(rows):
+def audit(rows, pairs=None):
+    ids = {id(r): i for i, r in enumerate(rows)}
     groups = defaultdict(list)
     for r in rows:
         if r['Agency Tracking Number']:
@@ -33,6 +34,8 @@ def audit(rows):
             continue
         if shared and a['Branch'] and a['Branch'] == b['Branch'] and norm(a['Topic Code']) and norm(a['Topic Code']) == norm(b['Topic Code']):
             counts['supported'] += 1
+            if pairs is not None:
+                pairs.add((ids[id(a)], ids[id(b)]))
             words = [set(re.findall('[a-z0-9]+', (r['Abstract'] or '').lower())) for r in (a,b)]
             if any(words):
                 overlap[norm(a['Award Title']) == norm(b['Award Title'])].append(len(set.intersection(*words))/len(set.union(*words)))

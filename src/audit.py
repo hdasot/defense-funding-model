@@ -28,7 +28,7 @@ def limit(d, months):
     return date(y, m+1, min(d.day, calendar.monthrange(y, m+1)[1]))
 
 
-def candidates(rows):
+def candidates(rows, pairs=None):
     index = defaultdict(list)
     for i, r in enumerate(rows):
         if r['Phase'] == 'Phase II' and r['start'] and norm(r['Topic Code']):
@@ -61,6 +61,8 @@ def candidates(rows):
             kind = 'weak'
             if a['Branch'] and a['Branch'] == b['Branch'] and norm(a['Award Title']) and norm(a['Award Title']) == norm(b['Award Title']):
                 kind = 'strict'
+                if pairs is not None:
+                    pairs.add((i, js[0]))
                 lags.append((b['start']-a['start']).days)
                 for h in CFG['horizons']:
                     counts[h] += int(b['start'] <= limit(a['start'], h))
