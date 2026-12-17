@@ -1,0 +1,81 @@
+{
+  "version": "3b.1",
+  "F7A": [
+    "inflation_yoy",
+    "inflation_mom",
+    "inflation_delta_3",
+    "inflation_delta_6",
+    "inflation_delta_12",
+    "inflation_sd_6",
+    "inflation_sd_12",
+    "inflation_sd_24",
+    "growth_24",
+    "growth_36",
+    "growth_60",
+    "inflation_accel_3"
+  ],
+  "F7B": [
+    "rate_latest",
+    "rate_month",
+    "rate_days_30",
+    "rate_days_90",
+    "rate_mean_3",
+    "rate_mean_6",
+    "rate_mean_12",
+    "rate_delta_1",
+    "rate_delta_3",
+    "rate_delta_6",
+    "rate_delta_12",
+    "rate_spread",
+    "rate_sd",
+    "rate_change_sd",
+    "rate_range",
+    "rate_up",
+    "rate_down"
+  ],
+  "F7C": [
+    "real_rate",
+    "real_fisher"
+  ],
+  "F7D": [
+    "real_usd",
+    "real_mean",
+    "real_median",
+    "real_decay_12",
+    "real_i",
+    "real_ii",
+    "real_usd_12",
+    "real_usd_24",
+    "real_usd_60",
+    "real_delta"
+  ],
+  "nominal": [
+    "usd",
+    "mean_usd",
+    "median_usd",
+    "decay_usd_12",
+    "i_usd",
+    "ii_usd",
+    "usd_12",
+    "usd_24",
+    "usd_60",
+    "delta_usd"
+  ],
+  "compact": [
+    "inflation_yoy",
+    "inflation_delta_6",
+    "inflation_sd_12",
+    "rate_month",
+    "rate_delta_6"
+  ],
+  "experiments": [
+    "baseline",
+    "baseline+nominal",
+    "baseline+F7D",
+    "baseline+F7A",
+    "baseline+F7B",
+    "baseline+compact",
+    "F0:F4+F7A:F7D"
+  ],
+  "operational": []
+}

@@ -2,13 +2,22 @@
 
 Estimate the probability that a company receiving Defense SBIR Phase I funding has any subsequent publicly recorded standard Defense SBIR Phase II award within 24 calendar months. The company can receive the award through any component or project. A funding event does not establish commercial success.
 
-**Phase 3A | Historical research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. No trained models, public scores, live validation or schedules exist.
+**Phase 3B.1 | Historical research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. No trained models, public scores, live validation or schedules exist.
 
 The original project-level extension required proving specific predecessor relationships that public documents rarely identified. Preserve the [original feasibility assessment](reports/data_feasibility_report.md) and earlier matching work for research. Those screens are not needed to build the current target.
 
+## Economic research extension
+
+See the [3B.1 results](reports/phase_3b1_macroeconomic_features.md), [source register](docs/economic_data_provenance.md) and [timing assumptions](docs/macroeconomic_methodology.md). With verified 3A artifacts and full CPIAUCNS.csv and DFF.csv in data/external/phase_3b/ run these commands from the repository root.
+
+    .venv/Scripts/python -m src.features.macro_pipeline
+    .venv/Scripts/python -m unittest discover -s tests
+
+Each run creates a timestamped directory under data/features/3b.1/<snapshot>/. Use only completed runs with manifest.json. Keep all local data out of Git. No training or operational permissions.
+
 ## Company features
 
-The [3A report](reports/phase_3a_feature_engineering.md) covers 89 research features and a 16-field baseline. Review the [dictionary](docs/feature_dictionary.md), [cutoffs](docs/feature_methodology.md), [planned experiments](docs/feature_experiment_registry.md) and [external data checklist](docs/phase_3b_download_checklist.md). External integration awaits approval.
+The [3A report](reports/phase_3a_feature_engineering.md) covers 89 research features and a 16-field baseline. Review the [dictionary](docs/feature_dictionary.md), [cutoffs](docs/feature_methodology.md), [planned experiments](docs/feature_experiment_registry.md) and [external data checklist](docs/phase_3b_download_checklist.md). The original checklist is retained for provenance.
 
 After verifying the local 2C release below, run from the repository root with the existing environment. Skip the pipeline if the current version is already built and verified. Running it replaces local feature artifacts for that version.
 
