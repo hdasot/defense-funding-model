@@ -2,9 +2,26 @@
 
 Estimate the probability that a company receiving Defense SBIR Phase I funding has any subsequent publicly recorded standard Defense SBIR Phase II award within 24 calendar months. The company can receive the award through any component or project. A funding event does not establish commercial success.
 
-**Phase 4A | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
+**Phase 4B | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
 
 The original project-level extension required proving specific predecessor relationships that public documents rarely identified. Preserve the [original feasibility assessment](reports/data_feasibility_report.md) and earlier matching work for research. Those screens are not needed to build the current target.
+
+## Research content and emerging firms
+
+[Phase 4B report](reports/phase_4b_emerging_company_modeling.md) and [development tables](reports/phase_4b_tables.md). Among 465 first eligible emerging firms, adding text to the structured model improved Brier slightly but left it worse than company history alone. The 56 top-decile selections provide limited evidence for a ranking advantage.
+
+![First-appearance results](reports/figures/first_appearance.svg)
+
+Run after the existing Phase 4A artifacts are verified. Use the pinned environment and keep all local artifacts private. [Text processing](docs/research_text_methodology.md) and [evaluation definitions](docs/emerging_company_evaluation.md) describe the retrospective assumptions.
+
+    .venv/Scripts/python -m src.models.check_cache
+    .venv/Scripts/python -m src.features.research
+    .venv/Scripts/python -m src.models.content
+    .venv/Scripts/python -m src.models.content_eval
+    .venv/Scripts/python -m src.models.content_report
+    .venv/Scripts/python -m src.models.content_figures
+    .venv/Scripts/python -m src.models.content_audit
+    .venv/Scripts/python -m unittest discover -s tests
 
 ## Statistical modeling
 

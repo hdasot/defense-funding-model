@@ -25,3 +25,7 @@
 ## 3B.1 extension
 
 [Macro config](../configs/macro.json) expands F7 into A-D. Use the original 16 alone, then add matched nominal dollars, real dollars, inflation, rates or the five compact variables in separate experiments. Seventh panel explores all eligible research features after resolving exact dependencies inside folds. Repeat with and without month sine/cosine and trend, plus calendar-only controls. Hold IDs, as-of scenarios, maturity, preprocessing budget and folds fixed within each comparison. Report coverage losses, calendar-block uncertainty, equal-month and company-weighted metrics. Never infer thousands of independent national conditions from repeated firms. Keep the existing model and cost protocol.
+
+## Phase 4B
+
+[Configuration](../configs/research.json) and SPECS in src/models/content.py record the panels. M7 = A+B+L, M8 = masked TF-IDF, M9 = latent text, M10 = M7 plus masked text, M11 = 4A baseline plus A+L+C+F+G, M12 = baseline plus A+L and masked text on emerging recipients, M13 = A+L and masked text on first eligible emerging recipients. Phase 4A models remain frozen. All new panels are research-only. Component, calendar, reported amount, strict versus lighter scrubbing, blanket phase removal, specialist, no-text and three-month company delay variants use the same fixed dates. Peer adds I to M11. See [results](../reports/phase_4b_tables.md).

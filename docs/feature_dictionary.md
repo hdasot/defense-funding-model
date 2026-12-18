@@ -76,3 +76,19 @@ Use only known Branch in H. No known exposure makes these measures null. Dollar 
 * F7B rate_latest is the last available effective daily percent. rate_days_N averages 30/90 calendar days ending there. rate_month averages all calendar days in the latest complete month, including weekend observations. rate_mean_N averages 3/6/12 complete monthly means equally. rate_delta_N subtracts the monthly mean 1/3/6/12 months earlier. rate_spread is mean 3 minus mean 12. rate_sd and rate_range use 12 monthly levels for SD and max minus min. rate_change_sd uses 12 successive monthly changes. rate_up and rate_down give fractions strictly positive and negative among those 12 changes. No target range or policy decision counts are inferred.
 * F7C uses the complete DFF mean for CPI month c minus its annual inflation in percentage points (real_rate). real_fisher divides this difference by one plus inflation divided by 100. Both are backward-looking proxies.
 * F7D uses January 2004 dollars per event. real_usd, real_mean and real_median aggregate all observed H amounts. real_i and real_ii sum by phase. real_usd_N sums trailing 12/24/60 months. real_delta subtracts prior from latest annual totals. real_decay_12 applies the F2 twelve-month weights. Empty means and medians remain null.
+
+## Research content | 4B
+
+All fields are conditional retrospective proxies. See [methodology](research_text_methodology.md). A–E assume receipt of Phase I information at origin. F–I use strictly earlier training-bank references. Numeric missing values use training medians and available missing flags. Text absence yields a zero vector.
+
+|Family|Definition, units and source|Risk and computation|
+|---|---|---|
+|F5A|A contains month sine/cosine, trend, trigger count, distinct topic, component and solicitation counts, months to September. L is component one-hot.|Origin fields, unknown component encoding zero. Administrative drift. Linear pooling.|
+|F5B|B contains log1p reported median dollars and 12/24/36 month weak component percentiles.|Revision risk and stale references. Requires ten peers.|
+|F5C|C uses title and abstract word counts, abstract unique word fraction, numeric token fraction and absence flag.|Empty fractions zero. Style and reporting drift.|
+|F5D|Title, abstract, concatenated or masked vectors with smoothed IDF and sublinear frequency.|Sparse fold vocabulary. Identity and boilerplate leakage possible.|
+|F5E|SVD projections of F5D, 25 or 50 axes.|Low-rank fit on training rows only. Signs and topics can drift.|
+|F5F|F contains maximum cosine, mean top ten positive cosine and maximum positive component cosine.|Earlier documents of other firms. Null without support. Sparse block search.|
+|F5G|G0 and G1 count earlier documents and firms with similarity at least 0.2. Novelty is one minus maximum, omitted as redundant.|Unavailable index or query gives null. Funded activity only.|
+|F5H|G2 counts similar prior 12-month rows less previous 12 months.|Frozen bank can mechanically suppress counts. Experimental only.|
+|F5I|I gives smoothed mature top ten peer rate, supporting neighbor count and mature firm count.|30-month strict embargo and firm cap. Cold-start support is weak.|

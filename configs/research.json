@@ -1,0 +1,17 @@
+{
+  "version": "4b1",
+  "primary": "emerging first eligible",
+  "selection": "firm Brier, then monthly top tenth lift",
+  "C": [
+    0.1,
+    1
+  ],
+  "seed": 416,
+  "terms": 5000,
+  "svd": [
+    25,
+    50
+  ],
+  "peers": 10,
+  "operational": []
+}
