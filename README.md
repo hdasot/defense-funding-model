@@ -2,9 +2,30 @@
 
 Estimate the probability that a company receiving Defense SBIR Phase I funding has any subsequent publicly recorded standard Defense SBIR Phase II award within 24 calendar months. The company can receive the award through any component or project. A funding event does not establish commercial success.
 
-**Phase 3B.1 | Historical research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. No trained models, public scores, live validation or schedules exist.
+**Phase 4A | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
 
 The original project-level extension required proving specific predecessor relationships that public documents rarely identified. Preserve the [original feasibility assessment](reports/data_feasibility_report.md) and earlier matching work for research. Those screens are not needed to build the current target.
+
+## Statistical modeling
+
+[Phase 4A results](reports/phase_4a_statistical_modeling.md) compare historical rates, logistic, ridge and elastic net models. Company-weighted development Brier improved from 0.2204 for prior funding frequency to 0.2056 for elastic net. [Company screening](reports/company_screening.md) shows why emerging precision falls from 87.8% monthly to 48.4% on first eligible appearances. The reserved test remains sealed.
+
+![Development comparisons](reports/figures/validation.svg)
+
+From this repository with the pinned environment and verified earlier local releases, run these modules in order. The training runner reuses completed configurations. Skip already verified stages when resuming. Keep artifacts local. Never deserialize an external model.
+
+    .venv/Scripts/python -m src.models.prepare
+    .venv/Scripts/python -m src.models.fit
+    .venv/Scripts/python -m src.models.evaluate
+    .venv/Scripts/python -m src.models.secondary
+    .venv/Scripts/python -m src.models.bench
+    .venv/Scripts/python -m src.models.audit
+    .venv/Scripts/python -m src.models.check_cache
+    .venv/Scripts/python -m src.models.prefix_check
+    .venv/Scripts/python -m src.models.screening
+    .venv/Scripts/python -m src.models.publish
+    .venv/Scripts/python -m src.models.appendix
+    .venv/Scripts/python -m unittest discover -s tests
 
 ## Economic research extension
 
@@ -13,7 +34,7 @@ See the [3B.1 results](reports/phase_3b1_macroeconomic_features.md), [source reg
     .venv/Scripts/python -m src.features.macro_pipeline
     .venv/Scripts/python -m unittest discover -s tests
 
-Each run creates a timestamped directory under data/features/3b.1/<snapshot>/. Use only completed runs with manifest.json. Keep all local data out of Git. No training or operational permissions.
+Each run creates a timestamped directory under data/features/3b.1/<snapshot>/. Use only completed runs with manifest.json. Keep all local data out of Git. Research training only.
 
 ## Company features
 
@@ -88,4 +109,4 @@ See the [feasibility decision](reports/phase_2b_feasibility_report.md) and [pilo
 
 These commands rerun development comparisons and blinded selection only. The original search results and leads.json remain local. The workbook generator requires the optional requirements-review.txt dependency and local leads.json containing case, url, date and note entries from the pilot log. Run python -m src.review_book in that environment. It refuses to overwrite a review copy. Never publish keys, private working files or completed reviews.
 
-See [local monthly refresh](docs/snapshot_versioning.md) for the manually executed snapshot commands. No scheduled work, trained models or production labels.
+See [local monthly refresh](docs/snapshot_versioning.md) for the manually executed snapshot commands. No scheduled work or production approval.
