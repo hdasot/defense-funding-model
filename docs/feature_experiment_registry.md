@@ -43,3 +43,7 @@ E and H denote expanded and baseline histories. A, B, C and L retain structured 
 ## Phase 5B.1
 
 [Frozen protocol](../configs/phase5b1.md), [strategy registry](temporal_training_strategies.md) and [results](../reports/phase_5b1_tables.md). Domain labels and retrospective shifts are diagnostic only. The supplementary equal-row baseline isolates company weighting from recency.
+
+## Phase 5B.2
+
+The [frozen protocol](../configs/phase5b2.md) compares 36 and 84 prior months on shared development observations and varies the training start separately. The [results](../reports/phase_5b2_historical_expansion.md) retain the three-year population for sensitivity analysis only. Neither rolling window replaces the canonical history rules. No calibration or promotion.
