@@ -23,3 +23,7 @@ The reported 232-second elapsed span is a filesystem timestamp estimate, from th
 ## Phase 5A
 
 The [nonlinear benchmark](phase_5a_benchmarking.md) distinguishes prepared estimator calls, pipeline calls, shared historical features and serialized storage. See the [tables](../reports/phase_5a_tables.md) for all four batch sizes.
+
+## Phase 5B.1
+
+[Stage timing and cache scope](temporal_training_strategies.md) cover only additional diagnostics and fits. Unchanged inference costs remain in the Phase 5A report.

@@ -39,3 +39,7 @@ E and H denote expanded and baseline histories. A, B, C and L retain structured 
 ## Phase 5A
 
 [Protocol](../configs/phase5a.md) and [configuration registry](nonlinear_modeling_methodology.md) specify M20 through M25. The [tables](../reports/phase_5a_tables.md) include all 63 fits and prediction-only sensitivities. Raw probabilities are preserved locally for review.
+
+## Phase 5B.1
+
+[Frozen protocol](../configs/phase5b1.md), [strategy registry](temporal_training_strategies.md) and [results](../reports/phase_5b1_tables.md). Domain labels and retrospective shifts are diagnostic only. The supplementary equal-row baseline isolates company weighting from recency.

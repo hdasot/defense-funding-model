@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 458"><title>Kish effective observations</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#142f49" font-size="16">
+<text x="20" y="32" font-size="22" font-weight="bold">Kish effective observations</text>
+<text x="20" y="59">Retrospective development research  /  darker cells indicate larger values within each column</text>
+<text x="224" y="91" font-weight="bold">2016</text>
+<text x="20" y="126">expand</text>
+<rect x="224" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.2912863143076281"/>
+<text x="234" y="126" fill="#112e43">1,845.915</text>
+<text x="20" y="164">roll24</text>
+<rect x="224" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="234" y="164" fill="#112e43">1,463.943</text>
+<text x="20" y="202">half12</text>
+<rect x="224" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.5894108994416603"/>
+<text x="234" y="202" fill="white">2,384.877</text>
+<text x="20" y="240">half24</text>
+<rect x="224" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.8645585441675137"/>
+<text x="234" y="240" fill="white">2,882.300</text>
+<text x="20" y="278">half36</text>
+<rect x="224" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.9274180243111484"/>
+<text x="234" y="278" fill="white">2,995.940</text>
+<text x="20" y="316">half60</text>
+<rect x="224" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.96094743123422"/>
+<text x="234" y="316" fill="white">3,056.556</text>
+<text x="20" y="354">firm24</text>
+<rect x="224" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.2221262613060898"/>
+<text x="234" y="354" fill="#112e43">1,720.885</text>
+<text x="20" y="392">component</text>
+<rect x="224" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.25787040253318266"/>
+<text x="234" y="392" fill="#112e43">1,785.505</text>
+<text x="20" y="430">row</text>
+<rect x="224" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="234" y="430" fill="white">3,091.000</text>
+<text x="366" y="91" font-weight="bold">2017</text>
+<rect x="366" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.39301514547050603"/>
+<text x="376" y="126" fill="#112e43">2,260.629</text>
+<rect x="366" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="376" y="164" fill="#112e43">1,289.899</text>
+<rect x="366" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.5097257994268378"/>
+<text x="376" y="202" fill="#112e43">2,622.575</text>
+<rect x="366" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.8176520540334239"/>
+<text x="376" y="240" fill="white">3,577.523</text>
+<rect x="366" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.9031747710384088"/>
+<text x="376" y="278" fill="white">3,842.748</text>
+<rect x="366" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.9516021529044267"/>
+<text x="376" y="316" fill="white">3,992.932</text>
+<rect x="366" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.2942012505991132"/>
+<text x="376" y="354" fill="#112e43">1,954.185</text>
+<rect x="366" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.3547762582385755"/>
+<text x="376" y="392" fill="#112e43">2,142.041</text>
+<rect x="366" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="376" y="430" fill="white">4,081.000</text>
+<text x="508" y="91" font-weight="bold">2018</text>
+<rect x="508" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.4099549298585853"/>
+<text x="518" y="126" fill="#112e43">2,543.617</text>
+<rect x="508" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="518" y="164" fill="#112e43">1,223.102</text>
+<rect x="508" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.43192807766155594"/>
+<text x="518" y="202" fill="#112e43">2,631.556</text>
+<rect x="508" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.7693523323523996"/>
+<text x="518" y="240" fill="white">3,981.965</text>
+<rect x="508" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.8771295241635831"/>
+<text x="518" y="278" fill="white">4,413.301</text>
+<rect x="508" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.941319220932815"/>
+<text x="518" y="316" fill="white">4,670.195</text>
+<rect x="508" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.29554715653865804"/>
+<text x="518" y="354" fill="#112e43">2,085.745</text>
+<rect x="508" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.3761015273047029"/>
+<text x="518" y="392" fill="#112e43">2,408.132</text>
+<rect x="508" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="518" y="430" fill="white">4,825.000</text>
+<text x="650" y="91" font-weight="bold">Mean Brier</text>
+<rect x="650" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.5400035543831846"/>
+<text x="660" y="126" fill="#112e43">0.256</text>
+<rect x="650" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="660" y="164" fill="white">0.263</text>
+<rect x="650" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.10541213805951337"/>
+<text x="660" y="202" fill="#112e43">0.248</text>
+<rect x="650" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.09316888037698762"/>
+<text x="660" y="240" fill="#112e43">0.248</text>
+<rect x="650" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.09002694053859027"/>
+<text x="660" y="278" fill="#112e43">0.248</text>
+<rect x="650" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.08735167892751072"/>
+<text x="660" y="316" fill="#112e43">0.248</text>
+<rect x="650" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.4399784045460174"/>
+<text x="660" y="354" fill="#112e43">0.254</text>
+<rect x="650" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.6547333986139635"/>
+<text x="660" y="392" fill="white">0.258</text>
+<rect x="650" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="660" y="430" fill="#112e43">0.248</text>
+<text x="792" y="91" font-weight="bold">Mean lift</text>
+<rect x="792" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.724047863642778"/>
+<text x="802" y="126" fill="white">1.088</text>
+<rect x="792" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="802" y="164" fill="#112e43">1.036</text>
+<rect x="792" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.6025787209787845"/>
+<text x="802" y="202" fill="white">1.078</text>
+<rect x="792" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.789848821256487"/>
+<text x="802" y="240" fill="white">1.093</text>
+<rect x="792" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="802" y="278" fill="white">1.108</text>
+<rect x="792" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.789848821256487"/>
+<text x="802" y="316" fill="white">1.093</text>
+<rect x="792" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.6025787209787845"/>
+<text x="802" y="354" fill="white">1.078</text>
+<rect x="792" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.26600211898307985"/>
+<text x="802" y="392" fill="#112e43">1.051</text>
+<rect x="792" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.789848821256487"/>
+<text x="802" y="430" fill="white">1.093</text>
+</g></svg>

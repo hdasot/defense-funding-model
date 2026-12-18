@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230"><title>First appearances by component</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#142f49" font-size="16">
+<text x="20" y="32" font-size="22" font-weight="bold">First appearances by component</text>
+<text x="20" y="59">Retrospective development research  /  darker cells indicate larger values within each column</text>
+<text x="224" y="91" font-weight="bold">Firms</text>
+<text x="20" y="126">2016</text>
+<rect x="224" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="234" y="126" fill="#112e43">164.000</text>
+<text x="20" y="164">2017</text>
+<rect x="224" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.5058064516129033"/>
+<text x="234" y="164" fill="#112e43">208.000</text>
+<text x="20" y="202">2018</text>
+<rect x="224" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="234" y="202" fill="white">257.000</text>
+<text x="366" y="91" font-weight="bold">Army</text>
+<rect x="366" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="376" y="126" fill="#112e43">22.000</text>
+<rect x="366" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="376" y="164" fill="white">47.000</text>
+<rect x="366" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.836"/>
+<text x="376" y="202" fill="white">43.000</text>
+<text x="508" y="91" font-weight="bold">Navy</text>
+<rect x="508" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="518" y="126" fill="white">55.000</text>
+<rect x="508" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="518" y="164" fill="#112e43">34.000</text>
+<rect x="508" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.7657142857142857"/>
+<text x="518" y="202" fill="white">50.000</text>
+<text x="650" y="91" font-weight="bold">Air Force</text>
+<rect x="650" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="660" y="126" fill="#112e43">28.000</text>
+<rect x="650" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.20558139534883724"/>
+<text x="660" y="164" fill="#112e43">40.000</text>
+<rect x="650" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="660" y="202" fill="white">114.000</text>
+<text x="792" y="91" font-weight="bold">Other</text>
+<rect x="792" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.2989189189189189"/>
+<text x="802" y="126" fill="#112e43">59.000</text>
+<rect x="792" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="802" y="164" fill="white">87.000</text>
+<rect x="792" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="802" y="202" fill="#112e43">50.000</text>
+</g></svg>

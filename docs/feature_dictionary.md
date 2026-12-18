@@ -100,3 +100,7 @@ See [fiscal and budget definitions](defense_funding_methodology.md) and [peer, a
 ## Phase 5A
 
 [Input sets A through E](nonlinear_modeling_methodology.md) reuse the 4A development histories, 4B training-only SVD25 and 4C historical reference bank. Feature order and training-only component levels are stored with each local pipeline.
+
+## Phase 5B.1
+
+[Diagnostic definitions](distribution_shift_methodology.md) include retrospective CPI adjustment, duration, reference support, measurement flags and domain features. No new production predictors were approved.

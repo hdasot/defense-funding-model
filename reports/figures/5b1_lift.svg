@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 382"><title>Monthly screening lift</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#142f49" font-size="16">
+<text x="20" y="32" font-size="22" font-weight="bold">Monthly screening lift</text>
+<text x="20" y="59">Retrospective development research  /  darker cells indicate larger values within each column</text>
+<text x="224" y="91" font-weight="bold">2016</text>
+<text x="20" y="126">M3</text>
+<rect x="224" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="234" y="126" fill="#112e43">1.051</text>
+<text x="20" y="164">M5</text>
+<rect x="224" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.1933208856989434"/>
+<text x="234" y="164" fill="#112e43">1.172</text>
+<text x="20" y="202">M10</text>
+<rect x="224" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="234" y="202" fill="white">2.011</text>
+<text x="20" y="240">M20</text>
+<rect x="224" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.8053582081668064"/>
+<text x="234" y="240" fill="white">1.825</text>
+<text x="20" y="278">M22</text>
+<rect x="224" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.46427927243889194"/>
+<text x="234" y="278" fill="#112e43">1.461</text>
+<text x="20" y="316">M25</text>
+<rect x="224" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.5521862146368081"/>
+<text x="234" y="316" fill="#112e43">1.555</text>
+<text x="20" y="354">Position</text>
+<text x="366" y="91" font-weight="bold">2017</text>
+<rect x="366" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.11917589809720511"/>
+<text x="376" y="126" fill="#112e43">1.043</text>
+<rect x="366" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="376" y="164" fill="#112e43">0.999</text>
+<rect x="366" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.6175763046269275"/>
+<text x="376" y="202" fill="white">1.601</text>
+<rect x="366" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.6388432207368389"/>
+<text x="376" y="240" fill="white">1.625</text>
+<rect x="366" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.70928988035092"/>
+<text x="376" y="278" fill="white">1.704</text>
+<rect x="366" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="376" y="316" fill="white">2.007</text>
+<text x="508" y="91" font-weight="bold">2018</text>
+<rect x="508" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="518" y="126" fill="white">1.091</text>
+<rect x="508" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="518" y="164" fill="white">1.091</text>
+<rect x="508" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.6538274634797581"/>
+<text x="518" y="202" fill="white">0.887</text>
+<rect x="508" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="518" y="240" fill="#112e43">0.527</text>
+<rect x="508" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.15283509522406993"/>
+<text x="518" y="278" fill="#112e43">0.573</text>
+<rect x="508" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.24429809203997377"/>
+<text x="518" y="316" fill="#112e43">0.630</text>
+<text x="650" y="91" font-weight="bold">Frozen 17</text>
+<rect x="650" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="660" y="126" fill="#112e43">1.033</text>
+<rect x="650" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.08941297893710151"/>
+<text x="660" y="164" fill="#112e43">1.043</text>
+<rect x="650" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.6050455365835476"/>
+<text x="660" y="202" fill="white">1.601</text>
+<rect x="650" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.6270477544857357"/>
+<text x="660" y="240" fill="white">1.625</text>
+<rect x="650" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.6999301012867329"/>
+<text x="660" y="278" fill="white">1.704</text>
+<rect x="650" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="660" y="316" fill="white">2.007</text>
+<rect x="650" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="660" y="354" fill="white">2.007</text>
+<text x="792" y="91" font-weight="bold">Frozen 18</text>
+<rect x="792" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.7449177341301041"/>
+<text x="802" y="126" fill="white">1.098</text>
+<rect x="792" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.7449177341301041"/>
+<text x="802" y="164" fill="white">1.098</text>
+<rect x="792" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="802" y="202" fill="white">1.320</text>
+<rect x="792" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="802" y="240" fill="#112e43">0.472</text>
+<rect x="792" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.5561061134569486"/>
+<text x="802" y="278" fill="#112e43">0.920</text>
+<rect x="792" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.5014361116210758"/>
+<text x="802" y="316" fill="#112e43">0.869</text>
+<rect x="792" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.6260804112355425"/>
+<text x="802" y="354" fill="white">0.986</text>
+</g></svg>

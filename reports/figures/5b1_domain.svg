@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1102 648"><title>Out-of-fold period classification | ROC area</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#142f49" font-size="16">
+<text x="20" y="32" font-size="22" font-weight="bold">Out-of-fold period classification | ROC area</text>
+<text x="20" y="59">Retrospective development research  /  darker cells indicate larger values within each column</text>
+<text x="224" y="91" font-weight="bold">History</text>
+<text x="20" y="126">t0 to 0 ridge</text>
+<rect x="224" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.7841558022818115"/>
+<text x="234" y="126" fill="white">0.556</text>
+<text x="20" y="164">t0 to 0 forest</text>
+<rect x="224" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.7790363606082799"/>
+<text x="234" y="164" fill="white">0.555</text>
+<text x="20" y="202">t2016 to 2016 ridge</text>
+<rect x="224" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="234" y="202" fill="white">0.581</text>
+<text x="20" y="240">t2016 to 2016 forest</text>
+<rect x="224" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.8918337077681044"/>
+<text x="234" y="240" fill="white">0.570</text>
+<text x="20" y="278">t2017 to 2017 ridge</text>
+<rect x="224" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.787223875162094"/>
+<text x="234" y="278" fill="white">0.556</text>
+<text x="20" y="316">t2017 to 2017 forest</text>
+<rect x="224" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.8150937670637445"/>
+<text x="234" y="316" fill="white">0.560</text>
+<text x="20" y="354">t2018 to 2018 ridge</text>
+<rect x="224" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.8072219563774348"/>
+<text x="234" y="354" fill="white">0.559</text>
+<text x="20" y="392">t2018 to 2018 forest</text>
+<rect x="224" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.7629691121483907"/>
+<text x="234" y="392" fill="white">0.553</text>
+<text x="20" y="430">2016 to 2017 ridge</text>
+<rect x="224" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="234" y="430" fill="#112e43">0.467</text>
+<text x="20" y="468">2016 to 2017 forest</text>
+<rect x="224" y="446" width="135" height="33" rx="3" fill="#05675f" opacity="0.14447057950541392"/>
+<text x="234" y="468" fill="#112e43">0.475</text>
+<text x="20" y="506">2017 to 2018 ridge</text>
+<rect x="224" y="484" width="135" height="33" rx="3" fill="#05675f" opacity="0.34263051294428204"/>
+<text x="234" y="506" fill="#112e43">0.500</text>
+<text x="20" y="544">2017 to 2018 forest</text>
+<rect x="224" y="522" width="135" height="33" rx="3" fill="#05675f" opacity="0.2980737343455329"/>
+<text x="234" y="544" fill="#112e43">0.495</text>
+<text x="20" y="582">2016 to 2018 ridge</text>
+<rect x="224" y="560" width="135" height="33" rx="3" fill="#05675f" opacity="0.3972469804998385"/>
+<text x="234" y="582" fill="#112e43">0.507</text>
+<text x="20" y="620">2016 to 2018 forest</text>
+<rect x="224" y="598" width="135" height="33" rx="3" fill="#05675f" opacity="0.30155495907995533"/>
+<text x="234" y="620" fill="#112e43">0.495</text>
+<text x="366" y="91" font-weight="bold">Award</text>
+<rect x="366" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.39926177579799854"/>
+<text x="376" y="126" fill="#112e43">0.709</text>
+<rect x="366" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.9477970258324849"/>
+<text x="376" y="164" fill="white">0.854</text>
+<rect x="366" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.43182086140712345"/>
+<text x="376" y="202" fill="#112e43">0.718</text>
+<rect x="366" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.514100328255886"/>
+<text x="376" y="240" fill="#112e43">0.739</text>
+<rect x="366" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.602415595090168"/>
+<text x="376" y="278" fill="white">0.763</text>
+<rect x="366" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.6648680815703432"/>
+<text x="376" y="316" fill="white">0.779</text>
+<rect x="366" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.4388710464354328"/>
+<text x="376" y="354" fill="#112e43">0.720</text>
+<rect x="366" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="376" y="392" fill="white">0.862</text>
+<rect x="366" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="376" y="430" fill="#112e43">0.625</text>
+<rect x="366" y="446" width="135" height="33" rx="3" fill="#05675f" opacity="0.15783796983334197"/>
+<text x="376" y="468" fill="#112e43">0.645</text>
+<rect x="366" y="484" width="135" height="33" rx="3" fill="#05675f" opacity="0.4826737911326082"/>
+<text x="376" y="506" fill="#112e43">0.731</text>
+<rect x="366" y="522" width="135" height="33" rx="3" fill="#05675f" opacity="0.5688976906598741"/>
+<text x="376" y="544" fill="#112e43">0.754</text>
+<rect x="366" y="560" width="135" height="33" rx="3" fill="#05675f" opacity="0.126465802803553"/>
+<text x="376" y="582" fill="#112e43">0.637</text>
+<rect x="366" y="598" width="135" height="33" rx="3" fill="#05675f" opacity="0.8023037251652558"/>
+<text x="376" y="620" fill="white">0.815</text>
+<text x="508" y="91" font-weight="bold">Component</text>
+<rect x="508" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.20455496086927763"/>
+<text x="518" y="126" fill="#112e43">0.581</text>
+<rect x="508" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.20542878573602447"/>
+<text x="518" y="164" fill="#112e43">0.581</text>
+<rect x="508" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.21466174362818347"/>
+<text x="518" y="202" fill="#112e43">0.582</text>
+<rect x="508" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="518" y="240" fill="#112e43">0.567</text>
+<rect x="508" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.3571144682247832"/>
+<text x="518" y="278" fill="#112e43">0.599</text>
+<rect x="508" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.27180028966271386"/>
+<text x="518" y="316" fill="#112e43">0.589</text>
+<rect x="508" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.376090110537937"/>
+<text x="518" y="354" fill="#112e43">0.601</text>
+<rect x="508" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.48771994209455344"/>
+<text x="518" y="392" fill="#112e43">0.614</text>
+<rect x="508" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.7804848368357574"/>
+<text x="518" y="430" fill="white">0.648</text>
+<rect x="508" y="446" width="135" height="33" rx="3" fill="#05675f" opacity="0.7083841160806474"/>
+<text x="518" y="468" fill="white">0.639</text>
+<rect x="508" y="484" width="135" height="33" rx="3" fill="#05675f" opacity="0.8795097406294045"/>
+<text x="518" y="506" fill="white">0.659</text>
+<rect x="508" y="522" width="135" height="33" rx="3" fill="#05675f" opacity="0.9613408760248623"/>
+<text x="518" y="544" fill="white">0.669</text>
+<rect x="508" y="560" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="518" y="582" fill="white">0.671</text>
+<rect x="508" y="598" width="135" height="33" rx="3" fill="#05675f" opacity="0.8945715448570885"/>
+<text x="518" y="620" fill="white">0.661</text>
+<text x="650" y="91" font-weight="bold">Text</text>
+<rect x="650" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.6416073932222798"/>
+<text x="660" y="126" fill="white">0.621</text>
+<rect x="650" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.8335087582950338"/>
+<text x="660" y="164" fill="white">0.670</text>
+<rect x="650" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.09505640009627085"/>
+<text x="660" y="202" fill="#112e43">0.483</text>
+<rect x="650" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="660" y="240" fill="#112e43">0.480</text>
+<rect x="650" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.5354333774730206"/>
+<text x="660" y="278" fill="#112e43">0.595</text>
+<rect x="650" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.7510037785796049"/>
+<text x="660" y="316" fill="white">0.649</text>
+<rect x="650" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.6308220626847743"/>
+<text x="660" y="354" fill="white">0.619</text>
+<rect x="650" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="660" y="392" fill="white">0.707</text>
+<rect x="650" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.6315130400648371"/>
+<text x="660" y="430" fill="white">0.619</text>
+<rect x="650" y="446" width="135" height="33" rx="3" fill="#05675f" opacity="0.5883571059367966"/>
+<text x="660" y="468" fill="white">0.608</text>
+<rect x="650" y="484" width="135" height="33" rx="3" fill="#05675f" opacity="0.3450599364843654"/>
+<text x="660" y="506" fill="#112e43">0.546</text>
+<rect x="650" y="522" width="135" height="33" rx="3" fill="#05675f" opacity="0.6656710259996783"/>
+<text x="660" y="544" fill="white">0.627</text>
+<rect x="650" y="560" width="135" height="33" rx="3" fill="#05675f" opacity="0.3853431175045325"/>
+<text x="660" y="582" fill="#112e43">0.557</text>
+<rect x="650" y="598" width="135" height="33" rx="3" fill="#05675f" opacity="0.7718519223987523"/>
+<text x="660" y="620" fill="white">0.654</text>
+<text x="792" y="91" font-weight="bold">Combined</text>
+<rect x="792" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.6751307479840641"/>
+<text x="802" y="126" fill="white">0.746</text>
+<rect x="792" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="802" y="164" fill="white">0.808</text>
+<rect x="792" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.5439786635913454"/>
+<text x="802" y="202" fill="#112e43">0.719</text>
+<rect x="792" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.13237612632022597"/>
+<text x="802" y="240" fill="#112e43">0.634</text>
+<rect x="792" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.5869791779714943"/>
+<text x="802" y="278" fill="white">0.727</text>
+<rect x="792" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.863219262739219"/>
+<text x="802" y="316" fill="white">0.784</text>
+<rect x="792" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.5881581010070472"/>
+<text x="802" y="354" fill="white">0.728</text>
+<rect x="792" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.8605217071157061"/>
+<text x="802" y="392" fill="white">0.784</text>
+<rect x="792" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.3416788740269658"/>
+<text x="802" y="430" fill="#112e43">0.677</text>
+<rect x="792" y="446" width="135" height="33" rx="3" fill="#05675f" opacity="0.3133558733722542"/>
+<text x="802" y="468" fill="#112e43">0.671</text>
+<rect x="792" y="484" width="135" height="33" rx="3" fill="#05675f" opacity="0.23847766379279528"/>
+<text x="802" y="506" fill="#112e43">0.656</text>
+<rect x="792" y="522" width="135" height="33" rx="3" fill="#05675f" opacity="0.7245635546998358"/>
+<text x="802" y="544" fill="white">0.756</text>
+<rect x="792" y="560" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="802" y="582" fill="#112e43">0.623</text>
+<rect x="792" y="598" width="135" height="33" rx="3" fill="#05675f" opacity="0.6302646817459283"/>
+<text x="802" y="620" fill="white">0.736</text>
+<text x="934" y="91" font-weight="bold">Calendar</text>
+<rect x="934" y="104" width="135" height="33" rx="3" fill="#05675f" opacity="0.08"/>
+<text x="944" y="126" fill="#112e43">1.000</text>
+<rect x="934" y="142" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="164" fill="white">1.000</text>
+<rect x="934" y="180" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="202" fill="white">1.000</text>
+<rect x="934" y="218" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="240" fill="white">1.000</text>
+<rect x="934" y="256" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="278" fill="white">1.000</text>
+<rect x="934" y="294" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="316" fill="white">1.000</text>
+<rect x="934" y="332" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="354" fill="white">1.000</text>
+<rect x="934" y="370" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="392" fill="white">1.000</text>
+<rect x="934" y="408" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="430" fill="white">1.000</text>
+<rect x="934" y="446" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="468" fill="white">1.000</text>
+<rect x="934" y="484" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="506" fill="white">1.000</text>
+<rect x="934" y="522" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="544" fill="white">1.000</text>
+<rect x="934" y="560" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="582" fill="white">1.000</text>
+<rect x="934" y="598" width="135" height="33" rx="3" fill="#05675f" opacity="0.98"/>
+<text x="944" y="620" fill="white">1.000</text>
+</g></svg>
