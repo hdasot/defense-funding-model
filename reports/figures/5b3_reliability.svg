@@ -1,0 +1,548 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2000" font-family="Arial" fill="#19324b"><rect width="100%" height="100%" fill="white"/>
+<text x="30" y="36" font-size="26">Emerging monitoring   /   observed vs predicted probability</text>
+<text x="30" y="65" font-size="14">Equal company weight   |   July 2017 to December 2018   |   95% firm intervals   |   hollow points below 30 firms</text>
+<text x="55" y="102" font-size="18">M1freq   /   raw</text>
+<path d="M55 332 L255 132" stroke="#8194ab" stroke-width="1"/>
+<path d="M55 332 L255 332" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="336" font-size="11">0%</text>
+<text x="55" y="350" font-size="11">0%</text>
+<path d="M55 232 L255 232" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="236" font-size="11">50%</text>
+<text x="155" y="350" font-size="11">50%</text>
+<path d="M55 132 L255 132" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="136" font-size="11">100%</text>
+<text x="255" y="350" font-size="11">100%</text>
+<text x="272" y="134" font-size="12">Bin    rows / firms</text>
+<path d="M180.2942 232.77620000000002 L180.2942 216.9872" stroke="#254c88" stroke-width="2"/>
+<circle cx="180.2942" cy="224.6244" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="259" font-size="12">60%   664 / 583</text>
+<path d="M185 395 L185 355.0" stroke="#254c88" stroke-width="16"/>
+<text x="445" y="102" font-size="18">M1freq   /   offset</text>
+<path d="M445 332 L645 132" stroke="#8194ab" stroke-width="1"/>
+<path d="M445 332 L645 332" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="336" font-size="11">0%</text>
+<text x="445" y="350" font-size="11">0%</text>
+<path d="M445 232 L645 232" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="236" font-size="11">50%</text>
+<text x="545" y="350" font-size="11">50%</text>
+<path d="M445 132 L645 132" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="136" font-size="11">100%</text>
+<text x="645" y="350" font-size="11">100%</text>
+<text x="662" y="134" font-size="12">Bin    rows / firms</text>
+<path d="M552.1666 232.77620000000002 L552.1666 216.9872" stroke="#00856b" stroke-width="2"/>
+<circle cx="552.1666" cy="224.6244" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="242" font-size="12">50%   664 / 583</text>
+<path d="M555 395 L555 355.0" stroke="#00856b" stroke-width="16"/>
+<text x="835" y="102" font-size="18">M1freq   /   platt</text>
+<text x="835" y="222" font-size="14">Constant score, no slope available</text>
+<text x="55" y="434" font-size="18">M3   /   raw</text>
+<path d="M55 664 L255 464" stroke="#8194ab" stroke-width="1"/>
+<path d="M55 664 L255 664" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="668" font-size="11">0%</text>
+<text x="55" y="682" font-size="11">0%</text>
+<path d="M55 564 L255 564" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="568" font-size="11">50%</text>
+<text x="155" y="682" font-size="11">50%</text>
+<path d="M55 464 L255 464" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="468" font-size="11">100%</text>
+<text x="255" y="682" font-size="11">100%</text>
+<text x="272" y="466" font-size="12">Bin    rows / firms</text>
+<path d="M94.2488 577.3582 L94.2488 552.9248" stroke="#254c88" stroke-width="2"/>
+<circle cx="94.2488" cy="564.6554" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="506" font-size="12">10%   265 / 265</text>
+<path d="M85 727 L85 711.0361445783133" stroke="#254c88" stroke-width="16"/>
+<path d="M99.45259999999999 583.3688 L99.45259999999999 557.404" stroke="#254c88" stroke-width="2"/>
+<circle cx="99.45259999999999" cy="570.3178" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="523" font-size="12">20%   257 / 255</text>
+<path d="M105 727 L105 711.5180722891566" stroke="#254c88" stroke-width="16"/>
+<path d="M125.4088 540.861 L125.4088 480.549" stroke="#254c88" stroke-width="2"/>
+<circle cx="125.4088" cy="508.2954" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="540" font-size="12">30%   34 / 34</text>
+<path d="M125 727 L125 724.9518072289156" stroke="#254c88" stroke-width="16"/>
+<path d="M145.22140000000002 540.5996 L145.22140000000002 478.35580000000004" stroke="#254c88" stroke-width="2"/>
+<circle cx="145.22140000000002" cy="509.5154" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="557" font-size="12">40%   36 / 34</text>
+<path d="M145 727 L145 724.8313253012049" stroke="#254c88" stroke-width="16"/>
+<path d="M162.44920000000002 524.996 L162.44920000000002 468.897" stroke="#254c88" stroke-width="2"/>
+<circle cx="162.44920000000002" cy="492.43600000000004" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="574" font-size="12">50%   29 / 28</text>
+<path d="M165 727 L165 725.2530120481928" stroke="#254c88" stroke-width="16"/>
+<path d="M182.466 499.627 L182.466 464.0" stroke="#254c88" stroke-width="2"/>
+<circle cx="182.466" cy="477.40779999999995" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="591" font-size="12">60%   28 / 24</text>
+<path d="M185 727 L185 725.3132530120482" stroke="#254c88" stroke-width="16"/>
+<path d="M201.7882 464.0 L201.7882 464.0" stroke="#254c88" stroke-width="2"/>
+<circle cx="201.7882" cy="464.0" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="608" font-size="12">70%   13 / 11</text>
+<path d="M205 727 L205 726.2168674698795" stroke="#254c88" stroke-width="16"/>
+<path d="M221.8944 464.0 L221.8944 464.0" stroke="#254c88" stroke-width="2"/>
+<circle cx="221.8944" cy="464.0" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="625" font-size="12">80%   2 / 1</text>
+<path d="M225 727 L225 726.8795180722891" stroke="#254c88" stroke-width="16"/>
+<text x="445" y="434" font-size="18">M3   /   offset</text>
+<path d="M445 664 L645 464" stroke="#8194ab" stroke-width="1"/>
+<path d="M445 664 L645 664" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="668" font-size="11">0%</text>
+<text x="445" y="682" font-size="11">0%</text>
+<path d="M445 564 L645 564" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="568" font-size="11">50%</text>
+<text x="545" y="682" font-size="11">50%</text>
+<path d="M445 464 L645 464" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="468" font-size="11">100%</text>
+<text x="645" y="682" font-size="11">100%</text>
+<text x="662" y="466" font-size="12">Bin    rows / firms</text>
+<path d="M502.9946 576.9384 L502.9946 553.6030000000001" stroke="#00856b" stroke-width="2"/>
+<circle cx="502.9946" cy="564.8432" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="523" font-size="12">20%   309 / 309</text>
+<path d="M495 727 L495 708.3855421686746" stroke="#00856b" stroke-width="16"/>
+<path d="M510.43 586.2618 L510.43 558.0234" stroke="#00856b" stroke-width="2"/>
+<circle cx="510.43" cy="572.0668000000001" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="540" font-size="12">30%   211 / 210</text>
+<path d="M515 727 L515 714.289156626506" stroke="#00856b" stroke-width="16"/>
+<path d="M538.4864 540.4936 L538.4864 477.4004" stroke="#00856b" stroke-width="2"/>
+<circle cx="538.4864" cy="505.6666" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="557" font-size="12">40%   32 / 32</text>
+<path d="M535 727 L535 725.0722891566265" stroke="#00856b" stroke-width="16"/>
+<path d="M556.679 558.9716 L556.679 486.4468" stroke="#00856b" stroke-width="2"/>
+<circle cx="556.679" cy="523.4378" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="574" font-size="12">50%   29 / 27</text>
+<path d="M555 727 L555 725.2530120481928" stroke="#00856b" stroke-width="16"/>
+<path d="M573.8482 510.45259999999996 L573.8482 468.02" stroke="#00856b" stroke-width="2"/>
+<circle cx="573.8482" cy="485.4438" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="591" font-size="12">60%   38 / 36</text>
+<path d="M575 727 L575 724.710843373494" stroke="#00856b" stroke-width="16"/>
+<path d="M594.0708 495.7108 L594.0708 464.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="594.0708" cy="476.22" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="608" font-size="12">70%   32 / 27</text>
+<path d="M595 727 L595 725.0722891566265" stroke="#00856b" stroke-width="16"/>
+<path d="M611.3006 464.0 L611.3006 464.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="611.3006" cy="464.0" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="625" font-size="12">80%   13 / 11</text>
+<path d="M615 727 L615 726.2168674698795" stroke="#00856b" stroke-width="16"/>
+<text x="835" y="434" font-size="18">M3   /   platt</text>
+<path d="M835 664 L1035 464" stroke="#8194ab" stroke-width="1"/>
+<path d="M835 664 L1035 664" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="668" font-size="11">0%</text>
+<text x="835" y="682" font-size="11">0%</text>
+<path d="M835 564 L1035 564" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="568" font-size="11">50%</text>
+<text x="935" y="682" font-size="11">50%</text>
+<path d="M835 464 L1035 464" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="468" font-size="11">100%</text>
+<text x="1035" y="682" font-size="11">100%</text>
+<text x="1052" y="466" font-size="12">Bin    rows / firms</text>
+<path d="M892.5662 635.4286 L892.5662 464.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="892.5662" cy="536.7272" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="523" font-size="12">20%   6 / 6</text>
+<path d="M885 727 L885 726.6385542168674" stroke="#b8491b" stroke-width="16"/>
+<path d="M901.6758 577.4548 L901.6758 559.6894" stroke="#b8491b" stroke-width="2"/>
+<circle cx="901.6758" cy="568.2988" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="540" font-size="12">30%   511 / 510</text>
+<path d="M905 727 L905 696.2168674698795" stroke="#b8491b" stroke-width="16"/>
+<path d="M925.8036 550.9566 L925.8036 477.4406" stroke="#b8491b" stroke-width="2"/>
+<circle cx="925.8036" cy="511.3684" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="557" font-size="12">40%   26 / 26</text>
+<path d="M925 727 L925 725.433734939759" stroke="#b8491b" stroke-width="16"/>
+<path d="M944.0382 539.3004 L944.0382 487.3756" stroke="#b8491b" stroke-width="2"/>
+<circle cx="944.0382" cy="511.7922" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="574" font-size="12">50%   43 / 41</text>
+<path d="M945 727 L945 724.4096385542168" stroke="#b8491b" stroke-width="16"/>
+<path d="M964.3754 517.2692 L964.3754 470.01160000000004" stroke="#b8491b" stroke-width="2"/>
+<circle cx="964.3754" cy="491.37940000000003" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="591" font-size="12">60%   43 / 40</text>
+<path d="M965 727 L965 724.4096385542168" stroke="#b8491b" stroke-width="16"/>
+<path d="M984.149 464.0 L984.149 464.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="984.149" cy="464.0" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="608" font-size="12">70%   28 / 24</text>
+<path d="M985 727 L985 725.3132530120482" stroke="#b8491b" stroke-width="16"/>
+<path d="M1000.3027999999999 464.0 L1000.3027999999999 464.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="1000.3027999999999" cy="464.0" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="625" font-size="12">80%   7 / 6</text>
+<path d="M1005 727 L1005 726.5783132530121" stroke="#b8491b" stroke-width="16"/>
+<text x="55" y="766" font-size="18">M5   /   raw</text>
+<path d="M55 996 L255 796" stroke="#8194ab" stroke-width="1"/>
+<path d="M55 996 L255 996" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="1000" font-size="11">0%</text>
+<text x="55" y="1014" font-size="11">0%</text>
+<path d="M55 896 L255 896" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="900" font-size="11">50%</text>
+<text x="155" y="1014" font-size="11">50%</text>
+<path d="M55 796 L255 796" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="800" font-size="11">100%</text>
+<text x="255" y="1014" font-size="11">100%</text>
+<text x="272" y="798" font-size="12">Bin    rows / firms</text>
+<path d="M93.8432 907.0366 L93.8432 883.7794" stroke="#254c88" stroke-width="2"/>
+<circle cx="93.8432" cy="894.9576" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="838" font-size="12">10%   281 / 281</text>
+<path d="M85 1059 L85 1042.0722891566265" stroke="#254c88" stroke-width="16"/>
+<path d="M100.05199999999999 922.1702 L100.05199999999999 896.1768" stroke="#254c88" stroke-width="2"/>
+<circle cx="100.05199999999999" cy="908.6174" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="855" font-size="12">20%   234 / 232</text>
+<path d="M105 1059 L105 1044.9036144578313" stroke="#254c88" stroke-width="16"/>
+<path d="M126.207 862.6666 L126.207 808.085" stroke="#254c88" stroke-width="2"/>
+<circle cx="126.207" cy="835.6694" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="872" font-size="12">30%   40 / 40</text>
+<path d="M125 1059 L125 1056.5903614457832" stroke="#254c88" stroke-width="16"/>
+<path d="M145.1494 872.8646 L145.1494 813.9744000000001" stroke="#254c88" stroke-width="2"/>
+<circle cx="145.1494" cy="841.8782" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="889" font-size="12">40%   35 / 33</text>
+<path d="M145 1059 L145 1056.8915662650602" stroke="#254c88" stroke-width="16"/>
+<path d="M164.0296 831.77 L164.0296 799.1146" stroke="#254c88" stroke-width="2"/>
+<circle cx="164.0296" cy="812.6794" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="906" font-size="12">50%   35 / 33</text>
+<path d="M165 1059 L165 1056.8915662650602" stroke="#254c88" stroke-width="16"/>
+<path d="M183.1516 825.7848 L183.1516 796.0" stroke="#254c88" stroke-width="2"/>
+<circle cx="183.1516" cy="804.1632" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="923" font-size="12">60%   21 / 20</text>
+<path d="M185 1059 L185 1057.7349397590363" stroke="#254c88" stroke-width="16"/>
+<path d="M201.5202 796.0 L201.5202 796.0" stroke="#254c88" stroke-width="2"/>
+<circle cx="201.5202" cy="796.0" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="940" font-size="12">70%   13 / 13</text>
+<path d="M205 1059 L205 1058.2168674698796" stroke="#254c88" stroke-width="16"/>
+<path d="M222.7028 796.0 L222.7028 796.0" stroke="#254c88" stroke-width="2"/>
+<circle cx="222.7028" cy="796.0" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="957" font-size="12">80%   5 / 4</text>
+<path d="M225 1059 L225 1058.698795180723" stroke="#254c88" stroke-width="16"/>
+<text x="445" y="766" font-size="18">M5   /   offset</text>
+<path d="M445 996 L645 796" stroke="#8194ab" stroke-width="1"/>
+<path d="M445 996 L645 996" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="1000" font-size="11">0%</text>
+<text x="445" y="1014" font-size="11">0%</text>
+<path d="M445 896 L645 896" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="900" font-size="11">50%</text>
+<text x="545" y="1014" font-size="11">50%</text>
+<path d="M445 796 L645 796" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="800" font-size="11">100%</text>
+<text x="645" y="1014" font-size="11">100%</text>
+<text x="662" y="798" font-size="12">Bin    rows / firms</text>
+<path d="M482.8076 996.0 L482.8076 996.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="482.8076" cy="996.0" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="838" font-size="12">10%   1 / 1</text>
+<path d="M475 1059 L475 1058.9397590361446" stroke="#00856b" stroke-width="16"/>
+<path d="M502.5874 909.653 L502.5874 887.7496" stroke="#00856b" stroke-width="2"/>
+<circle cx="502.5874" cy="898.217" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="855" font-size="12">20%   296 / 296</text>
+<path d="M495 1059 L495 1041.1686746987953" stroke="#00856b" stroke-width="16"/>
+<path d="M509.9574 919.9024 L509.9574 891.4412" stroke="#00856b" stroke-width="2"/>
+<circle cx="509.9574" cy="905.0878" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="872" font-size="12">30%   207 / 206</text>
+<path d="M515 1059 L515 1046.5301204819277" stroke="#00856b" stroke-width="16"/>
+<path d="M534.3494000000001 879.242 L534.3494000000001 818.712" stroke="#00856b" stroke-width="2"/>
+<circle cx="534.3494000000001" cy="846.2794" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="889" font-size="12">40%   38 / 37</text>
+<path d="M535 1059 L535 1056.710843373494" stroke="#00856b" stroke-width="16"/>
+<path d="M554.3502 882.3966 L554.3502 818.3027999999999" stroke="#00856b" stroke-width="2"/>
+<circle cx="554.3502" cy="850.1538" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="906" font-size="12">50%   38 / 36</text>
+<path d="M555 1059 L555 1056.710843373494" stroke="#00856b" stroke-width="16"/>
+<path d="M574.9244 841.5226 L574.9244 800.3838000000001" stroke="#00856b" stroke-width="2"/>
+<circle cx="574.9244" cy="818.6064" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="923" font-size="12">60%   40 / 38</text>
+<path d="M575 1059 L575 1056.5903614457832" stroke="#00856b" stroke-width="16"/>
+<path d="M593.4724 819.3144 L593.4724 796.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="593.4724" cy="802.4172" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="940" font-size="12">70%   27 / 26</text>
+<path d="M595 1059 L595 1057.3734939759036" stroke="#00856b" stroke-width="16"/>
+<path d="M612.1418 796.0 L612.1418 796.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="612.1418" cy="796.0" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="957" font-size="12">80%   16 / 12</text>
+<path d="M615 1059 L615 1058.0361445783133" stroke="#00856b" stroke-width="16"/>
+<path d="M627.9362 796.0 L627.9362 796.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="627.9362" cy="796.0" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="974" font-size="12">90%   1 / 1</text>
+<path d="M635 1059 L635 1058.9397590361446" stroke="#00856b" stroke-width="16"/>
+<text x="835" y="766" font-size="18">M5   /   platt</text>
+<path d="M835 996 L1035 796" stroke="#8194ab" stroke-width="1"/>
+<path d="M835 996 L1035 996" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="1000" font-size="11">0%</text>
+<text x="835" y="1014" font-size="11">0%</text>
+<path d="M835 896 L1035 896" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="900" font-size="11">50%</text>
+<text x="935" y="1014" font-size="11">50%</text>
+<path d="M835 796 L1035 796" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="800" font-size="11">100%</text>
+<text x="1035" y="1014" font-size="11">100%</text>
+<text x="1052" y="798" font-size="12">Bin    rows / firms</text>
+<path d="M894.3712 909.3488 L894.3712 876.1226" stroke="#b8491b" stroke-width="2"/>
+<circle cx="894.3712" cy="892.1446" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="855" font-size="12">20%   147 / 147</text>
+<path d="M885 1059 L885 1050.144578313253" stroke="#b8491b" stroke-width="16"/>
+<path d="M899.0946 915.8708 L899.0946 894.5548" stroke="#b8491b" stroke-width="2"/>
+<circle cx="899.0946" cy="905.3318" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="872" font-size="12">30%   353 / 353</text>
+<path d="M905 1059 L905 1037.7349397590363" stroke="#b8491b" stroke-width="16"/>
+<path d="M923.9858 881.1677999999999 L923.9858 822.6538" stroke="#b8491b" stroke-width="2"/>
+<circle cx="923.9858" cy="848.8498" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="889" font-size="12">40%   41 / 40</text>
+<path d="M925 1059 L925 1056.5301204819277" stroke="#b8491b" stroke-width="16"/>
+<path d="M943.9132 879.12 L943.9132 817.4614" stroke="#b8491b" stroke-width="2"/>
+<circle cx="943.9132" cy="847.613" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="906" font-size="12">50%   40 / 38</text>
+<path d="M945 1059 L945 1056.5903614457832" stroke="#b8491b" stroke-width="16"/>
+<path d="M964.362 838.742 L964.362 800.1666" stroke="#b8491b" stroke-width="2"/>
+<circle cx="964.362" cy="817.33" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="923" font-size="12">60%   42 / 39</text>
+<path d="M965 1059 L965 1056.4698795180723" stroke="#b8491b" stroke-width="16"/>
+<path d="M984.5044 816.3389999999999 L984.5044 796.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="984.5044" cy="801.9406" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="940" font-size="12">70%   30 / 28</text>
+<path d="M985 1059 L985 1057.1927710843374" stroke="#b8491b" stroke-width="16"/>
+<path d="M1005.081 796.0 L1005.081 796.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="1005.081" cy="796.0" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="957" font-size="12">80%   10 / 7</text>
+<path d="M1005 1059 L1005 1058.3975903614457" stroke="#b8491b" stroke-width="16"/>
+<path d="M1015.7368 796.0 L1015.7368 796.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="1015.7368" cy="796.0" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="974" font-size="12">90%   1 / 1</text>
+<path d="M1025 1059 L1025 1058.9397590361446" stroke="#b8491b" stroke-width="16"/>
+<text x="55" y="1098" font-size="18">M20   /   raw</text>
+<path d="M55 1328 L255 1128" stroke="#8194ab" stroke-width="1"/>
+<path d="M55 1328 L255 1328" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="1332" font-size="11">0%</text>
+<text x="55" y="1346" font-size="11">0%</text>
+<path d="M55 1228 L255 1228" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="1232" font-size="11">50%</text>
+<text x="155" y="1346" font-size="11">50%</text>
+<path d="M55 1128 L255 1128" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="1132" font-size="11">100%</text>
+<text x="255" y="1346" font-size="11">100%</text>
+<text x="272" y="1130" font-size="12">Bin    rows / firms</text>
+<path d="M130.435 1237.091 L130.435 1173.747" stroke="#254c88" stroke-width="2"/>
+<circle cx="130.435" cy="1205.1428" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1204" font-size="12">30%   36 / 36</text>
+<path d="M125 1391 L125 1388.8313253012047" stroke="#254c88" stroke-width="16"/>
+<path d="M145.45780000000002 1255.559 L145.45780000000002 1223.3162" stroke="#254c88" stroke-width="2"/>
+<circle cx="145.45780000000002" cy="1239.883" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1221" font-size="12">40%   141 / 141</text>
+<path d="M145 1391 L145 1382.5060240963855" stroke="#254c88" stroke-width="16"/>
+<path d="M163.9672 1258.3222 L163.9672 1226.2044" stroke="#254c88" stroke-width="2"/>
+<circle cx="163.9672" cy="1243.2204" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1238" font-size="12">50%   126 / 126</text>
+<path d="M165 1391 L165 1383.4096385542168" stroke="#254c88" stroke-width="16"/>
+<path d="M184.7026 1276.4678 L184.7026 1224.9106" stroke="#254c88" stroke-width="2"/>
+<circle cx="184.7026" cy="1251.839" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1255" font-size="12">60%   62 / 60</text>
+<path d="M185 1391 L185 1387.2650602409637" stroke="#254c88" stroke-width="16"/>
+<path d="M205.0084 1235.7884 L205.0084 1205.1214" stroke="#254c88" stroke-width="2"/>
+<circle cx="205.0084" cy="1220.5946" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1272" font-size="12">70%   171 / 166</text>
+<path d="M205 1391 L205 1380.698795180723" stroke="#254c88" stroke-width="16"/>
+<path d="M221.4288 1164.4018 L221.4288 1139.29" stroke="#254c88" stroke-width="2"/>
+<circle cx="221.4288" cy="1150.6298" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1289" font-size="12">80%   118 / 101</text>
+<path d="M225 1391 L225 1383.8915662650602" stroke="#254c88" stroke-width="16"/>
+<path d="M237.7738 1128.0 L237.7738 1128.0" stroke="#254c88" stroke-width="2"/>
+<circle cx="237.7738" cy="1128.0" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="1306" font-size="12">90%   10 / 7</text>
+<path d="M245 1391 L245 1390.3975903614457" stroke="#254c88" stroke-width="16"/>
+<text x="445" y="1098" font-size="18">M20   /   offset</text>
+<path d="M445 1328 L645 1128" stroke="#8194ab" stroke-width="1"/>
+<path d="M445 1328 L645 1328" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="1332" font-size="11">0%</text>
+<text x="445" y="1346" font-size="11">0%</text>
+<path d="M445 1228 L645 1228" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="1232" font-size="11">50%</text>
+<text x="545" y="1346" font-size="11">50%</text>
+<path d="M445 1128 L645 1128" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="1132" font-size="11">100%</text>
+<text x="645" y="1346" font-size="11">100%</text>
+<text x="662" y="1130" font-size="12">Bin    rows / firms</text>
+<path d="M500.0584 1247.2962 L500.0584 1196.3482" stroke="#00856b" stroke-width="2"/>
+<circle cx="500.0584" cy="1221.8462" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1187" font-size="12">20%   66 / 66</text>
+<path d="M495 1391 L495 1387.0240963855422" stroke="#00856b" stroke-width="16"/>
+<path d="M515.1392 1249.2894000000001 L515.1392 1218.509" stroke="#00856b" stroke-width="2"/>
+<circle cx="515.1392" cy="1233.6686" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1204" font-size="12">30%   159 / 159</text>
+<path d="M515 1391 L515 1381.421686746988" stroke="#00856b" stroke-width="16"/>
+<path d="M533.2392 1276.0898 L533.2392 1241.6743999999999" stroke="#00856b" stroke-width="2"/>
+<circle cx="533.2392" cy="1259.1828" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1221" font-size="12">40%   101 / 101</text>
+<path d="M535 1391 L535 1384.9156626506024" stroke="#00856b" stroke-width="16"/>
+<path d="M557.0292 1276.7138 L557.0292 1227.0942" stroke="#00856b" stroke-width="2"/>
+<circle cx="557.0292" cy="1252.2902" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1238" font-size="12">50%   61 / 60</text>
+<path d="M555 1391 L555 1387.3253012048192" stroke="#00856b" stroke-width="16"/>
+<path d="M573.8564 1230.9316 L573.8564 1197.3854000000001" stroke="#00856b" stroke-width="2"/>
+<circle cx="573.8564" cy="1214.4086" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1255" font-size="12">60%   148 / 145</text>
+<path d="M575 1391 L575 1382.0843373493976" stroke="#00856b" stroke-width="16"/>
+<path d="M591.9638 1168.0496 L591.9638 1140.3532" stroke="#00856b" stroke-width="2"/>
+<circle cx="591.9638" cy="1152.9624" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1272" font-size="12">70%   101 / 92</text>
+<path d="M595 1391 L595 1384.9156626506024" stroke="#00856b" stroke-width="16"/>
+<path d="M612.1197999999999 1128.0 L612.1197999999999 1128.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="612.1197999999999" cy="1128.0" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="1289" font-size="12">80%   28 / 19</text>
+<path d="M615 1391 L615 1389.313253012048" stroke="#00856b" stroke-width="16"/>
+<text x="835" y="1098" font-size="18">M20   /   platt</text>
+<path d="M835 1328 L1035 1128" stroke="#8194ab" stroke-width="1"/>
+<path d="M835 1328 L1035 1328" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="1332" font-size="11">0%</text>
+<text x="835" y="1346" font-size="11">0%</text>
+<path d="M835 1228 L1035 1228" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="1232" font-size="11">50%</text>
+<text x="935" y="1346" font-size="11">50%</text>
+<path d="M835 1128 L1035 1128" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="1132" font-size="11">100%</text>
+<text x="1035" y="1346" font-size="11">100%</text>
+<text x="1052" y="1130" font-size="12">Bin    rows / firms</text>
+<path d="M891.5378000000001 1236.0556 L891.5378000000001 1176.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="891.5378000000001" cy="1203.6098" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1187" font-size="12">20%   42 / 42</text>
+<path d="M885 1391 L885 1388.4698795180723" stroke="#b8491b" stroke-width="16"/>
+<path d="M905.236 1251.051 L905.236 1221.8626" stroke="#b8491b" stroke-width="2"/>
+<circle cx="905.236" cy="1236.8594" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1204" font-size="12">30%   163 / 163</text>
+<path d="M905 1391 L905 1381.1807228915663" stroke="#b8491b" stroke-width="16"/>
+<path d="M923.1888 1270.4228 L923.1888 1237.3342" stroke="#b8491b" stroke-width="2"/>
+<circle cx="923.1888" cy="1253.9818" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1221" font-size="12">40%   120 / 120</text>
+<path d="M925 1391 L925 1383.7710843373493" stroke="#b8491b" stroke-width="16"/>
+<path d="M947.4452 1277.2716 L947.4452 1231.7628" stroke="#b8491b" stroke-width="2"/>
+<circle cx="947.4452" cy="1254.6304" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1238" font-size="12">50%   70 / 69</text>
+<path d="M945 1391 L945 1386.7831325301204" stroke="#b8491b" stroke-width="16"/>
+<path d="M964.4834000000001 1217.5728 L964.4834000000001 1187.073" stroke="#b8491b" stroke-width="2"/>
+<circle cx="964.4834000000001" cy="1202.9512" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1255" font-size="12">60%   165 / 161</text>
+<path d="M965 1391 L965 1381.0602409638554" stroke="#b8491b" stroke-width="16"/>
+<path d="M982.2428 1165.7982 L982.2428 1136.4374" stroke="#b8491b" stroke-width="2"/>
+<circle cx="982.2428" cy="1149.9972" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1272" font-size="12">70%   80 / 72</text>
+<path d="M985 1391 L985 1386.1807228915663" stroke="#b8491b" stroke-width="16"/>
+<path d="M1000.378 1128.0 L1000.378 1128.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="1000.378" cy="1128.0" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="1289" font-size="12">80%   24 / 15</text>
+<path d="M1005 1391 L1005 1389.55421686747" stroke="#b8491b" stroke-width="16"/>
+<text x="55" y="1430" font-size="18">M22   /   raw</text>
+<path d="M55 1660 L255 1460" stroke="#8194ab" stroke-width="1"/>
+<path d="M55 1660 L255 1660" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="1664" font-size="11">0%</text>
+<text x="55" y="1678" font-size="11">0%</text>
+<path d="M55 1560 L255 1560" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="1564" font-size="11">50%</text>
+<text x="155" y="1678" font-size="11">50%</text>
+<path d="M55 1460 L255 1460" stroke="#ccd5de" stroke-width="1"/>
+<text x="20" y="1464" font-size="11">100%</text>
+<text x="255" y="1678" font-size="11">100%</text>
+<text x="272" y="1462" font-size="12">Bin    rows / firms</text>
+<path d="M113.72659999999999 1562.7042 L113.72659999999999 1473.326" stroke="#254c88" stroke-width="2"/>
+<circle cx="113.72659999999999" cy="1517.1428" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="1519" font-size="12">20%   18 / 18</text>
+<path d="M105 1723 L105 1721.9156626506024" stroke="#254c88" stroke-width="16"/>
+<path d="M125.0832 1579.8708 L125.0832 1536.1598" stroke="#254c88" stroke-width="2"/>
+<circle cx="125.0832" cy="1558.2036" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1536" font-size="12">30%   85 / 85</text>
+<path d="M125 1723 L125 1717.879518072289" stroke="#254c88" stroke-width="16"/>
+<path d="M143.1836 1649.47222 L143.1836 1536.5384" stroke="#254c88" stroke-width="2"/>
+<circle cx="143.1836" cy="1596.3636" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="1553" font-size="12">40%   12 / 12</text>
+<path d="M145 1723 L145 1722.2771084337348" stroke="#254c88" stroke-width="16"/>
+<path d="M166.251 1629.8216 L166.251 1573.7086" stroke="#254c88" stroke-width="2"/>
+<circle cx="166.251" cy="1604.0" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1570" font-size="12">50%   36 / 36</text>
+<path d="M165 1723 L165 1720.8313253012047" stroke="#254c88" stroke-width="16"/>
+<path d="M185.037 1642.75862 L185.037 1590.5424" stroke="#254c88" stroke-width="2"/>
+<circle cx="185.037" cy="1618.8236" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1587" font-size="12">60%   38 / 37</text>
+<path d="M185 1723 L185 1720.710843373494" stroke="#254c88" stroke-width="16"/>
+<path d="M207.6726 1558.4678 L207.6726 1460.0" stroke="#254c88" stroke-width="2"/>
+<circle cx="207.6726" cy="1499.1304" r="4" fill="white" stroke="#254c88"/>
+<text x="272" y="1604" font-size="12">70%   12 / 12</text>
+<path d="M205 1723 L205 1722.2771084337348" stroke="#254c88" stroke-width="16"/>
+<path d="M228.8592 1565.9602 L228.8592 1538.4422" stroke="#254c88" stroke-width="2"/>
+<circle cx="228.8592" cy="1552.401" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1621" font-size="12">80%   210 / 202</text>
+<path d="M225 1723 L225 1710.3493975903614" stroke="#254c88" stroke-width="16"/>
+<path d="M238.3596 1548.0356 L238.3596 1521.8844" stroke="#254c88" stroke-width="2"/>
+<circle cx="238.3596" cy="1534.2748" r="4" fill="#254c88" stroke="#254c88"/>
+<text x="272" y="1638" font-size="12">90%   253 / 221</text>
+<path d="M245 1723 L245 1707.7590361445782" stroke="#254c88" stroke-width="16"/>
+<text x="445" y="1430" font-size="18">M22   /   offset</text>
+<path d="M445 1660 L645 1460" stroke="#8194ab" stroke-width="1"/>
+<path d="M445 1660 L645 1660" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="1664" font-size="11">0%</text>
+<text x="445" y="1678" font-size="11">0%</text>
+<path d="M445 1560 L645 1560" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="1564" font-size="11">50%</text>
+<text x="545" y="1678" font-size="11">50%</text>
+<path d="M445 1460 L645 1460" stroke="#ccd5de" stroke-width="1"/>
+<text x="410" y="1464" font-size="11">100%</text>
+<text x="645" y="1678" font-size="11">100%</text>
+<text x="662" y="1462" font-size="12">Bin    rows / firms</text>
+<path d="M463.98936 1460.0 L463.98936 1460.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="463.98936" cy="1460.0" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="1485" font-size="12">0%   1 / 1</text>
+<path d="M455 1723 L455 1722.9397590361446" stroke="#00856b" stroke-width="16"/>
+<path d="M471.6442 1576.6586 L471.6442 1539.7124" stroke="#00856b" stroke-width="2"/>
+<circle cx="471.6442" cy="1557.2728" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1502" font-size="12">10%   112 / 112</text>
+<path d="M475 1723 L475 1716.2530120481927" stroke="#00856b" stroke-width="16"/>
+<path d="M497.3048 1625.8304 L497.3048 1567.2948" stroke="#00856b" stroke-width="2"/>
+<circle cx="497.3048" cy="1597.799" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1519" font-size="12">20%   38 / 38</text>
+<path d="M495 1723 L495 1720.710843373494" stroke="#00856b" stroke-width="16"/>
+<path d="M514.439 1642.75862 L514.439 1590.5424" stroke="#00856b" stroke-width="2"/>
+<circle cx="514.439" cy="1618.8236" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1536" font-size="12">30%   38 / 37</text>
+<path d="M515 1723 L515 1720.710843373494" stroke="#00856b" stroke-width="16"/>
+<path d="M532.3122 1629.2858 L532.3122 1460.0" stroke="#00856b" stroke-width="2"/>
+<circle cx="532.3122" cy="1541.8182" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="1553" font-size="12">40%   7 / 7</text>
+<path d="M535 1723 L535 1722.578313253012" stroke="#00856b" stroke-width="16"/>
+<path d="M557.9721999999999 1552.8462 L557.9721999999999 1471.2084" stroke="#00856b" stroke-width="2"/>
+<circle cx="557.9721999999999" cy="1506.602" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="1570" font-size="12">50%   21 / 21</text>
+<path d="M555 1723 L555 1721.7349397590363" stroke="#00856b" stroke-width="16"/>
+<path d="M576.749 1570.5062 L576.749 1540.982" stroke="#00856b" stroke-width="2"/>
+<circle cx="576.749" cy="1555.7006000000001" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1587" font-size="12">60%   182 / 177</text>
+<path d="M575 1723 L575 1712.0361445783133" stroke="#00856b" stroke-width="16"/>
+<path d="M595.527 1551.816 L595.527 1524.5736" stroke="#00856b" stroke-width="2"/>
+<circle cx="595.527" cy="1537.5474" r="4" fill="#00856b" stroke="#00856b"/>
+<text x="662" y="1604" font-size="12">70%   237 / 220</text>
+<path d="M595 1723 L595 1708.7228915662652" stroke="#00856b" stroke-width="16"/>
+<path d="M607.917 1525.0586 L607.917 1464.3824" stroke="#00856b" stroke-width="2"/>
+<circle cx="607.917" cy="1491.6028000000001" r="4" fill="white" stroke="#00856b"/>
+<text x="662" y="1621" font-size="12">80%   28 / 23</text>
+<path d="M615 1723 L615 1721.313253012048" stroke="#00856b" stroke-width="16"/>
+<text x="835" y="1430" font-size="18">M22   /   platt</text>
+<path d="M835 1660 L1035 1460" stroke="#8194ab" stroke-width="1"/>
+<path d="M835 1660 L1035 1660" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="1664" font-size="11">0%</text>
+<text x="835" y="1678" font-size="11">0%</text>
+<path d="M835 1560 L1035 1560" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="1564" font-size="11">50%</text>
+<text x="935" y="1678" font-size="11">50%</text>
+<path d="M835 1460 L1035 1460" stroke="#ccd5de" stroke-width="1"/>
+<text x="800" y="1464" font-size="11">100%</text>
+<text x="1035" y="1678" font-size="11">100%</text>
+<text x="1052" y="1462" font-size="12">Bin    rows / firms</text>
+<path d="M893.0976 1565.8228 L893.0976 1502.3868" stroke="#b8491b" stroke-width="2"/>
+<circle cx="893.0976" cy="1534.074" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1519" font-size="12">20%   41 / 41</text>
+<path d="M885 1723 L885 1720.5301204819277" stroke="#b8491b" stroke-width="16"/>
+<path d="M900.7544 1593.7682 L900.7544 1552.2504" stroke="#b8491b" stroke-width="2"/>
+<circle cx="900.7544" cy="1573.0434" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1536" font-size="12">30%   83 / 83</text>
+<path d="M905 1723 L905 1718.0" stroke="#b8491b" stroke-width="16"/>
+<path d="M921.7888 1628.11 L921.7888 1585.729" stroke="#b8491b" stroke-width="2"/>
+<circle cx="921.7888" cy="1607.139" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1553" font-size="12">40%   70 / 69</text>
+<path d="M925 1723 L925 1718.7831325301204" stroke="#b8491b" stroke-width="16"/>
+<path d="M951.3484 1551.2348 L951.3484 1510.4194" stroke="#b8491b" stroke-width="2"/>
+<circle cx="951.3484" cy="1530.1298" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1570" font-size="12">50%   89 / 87</text>
+<path d="M945 1723 L945 1717.6385542168675" stroke="#b8491b" stroke-width="16"/>
+<path d="M962.7614 1556.9714 L962.7614 1534.2946" stroke="#b8491b" stroke-width="2"/>
+<circle cx="962.7614" cy="1545.1832" r="4" fill="#b8491b" stroke="#b8491b"/>
+<text x="1052" y="1587" font-size="12">60%   380 / 333</text>
+<path d="M965 1723 L965 1700.1084337349398" stroke="#b8491b" stroke-width="16"/>
+<path d="M976.5706 1460.0 L976.5706 1460.0" stroke="#b8491b" stroke-width="2"/>
+<circle cx="976.5706" cy="1460.0" r="4" fill="white" stroke="#b8491b"/>
+<text x="1052" y="1604" font-size="12">70%   1 / 1</text>
+<path d="M985 1723 L985 1722.9397590361446" stroke="#b8491b" stroke-width="16"/>
+<text x="32" y="1750" font-size="15">Lower panels show observation share per tenth. Bin labels give the lower endpoint. Diagonal indicates perfect calibration.</text>
+<text x="32" y="1780" font-size="15">Read intervals alongside month-block sensitivity in the tables. The evaluation period has informed prior research.</text>
+</svg>

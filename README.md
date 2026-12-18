@@ -2,7 +2,7 @@
 
 Estimate the probability that a company receiving Defense SBIR Phase I funding has any subsequent publicly recorded standard Defense SBIR Phase II award within 24 calendar months. The company can receive the award through any component or project. A funding event does not establish commercial success.
 
-**Phase 5B.2 | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
+**Phase 5B.3 | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
 
 The original project-level extension required proving specific predecessor relationships that public documents rarely identified. Preserve the [original feasibility assessment](reports/data_feasibility_report.md) and earlier matching work for research. Those screens are not needed to build the current target.
 
@@ -170,3 +170,7 @@ See the [decision report](reports/phase_5b1_temporal_robustness.md), [tables](re
 ## Phase 5B.2
 
 The seven-year framework remains canonical. The [historical expansion study](reports/phase_5b2_historical_expansion.md) evaluates a separate three-year population. See the [annual tables](reports/phase_5b2_tables.md).
+
+## Phase 5B.3
+
+[Probability calibration](reports/phase_5b3_probability_calibration.md) uses a single frozen training vintage in the experimental three-year population. Retain rankings for research. No calibrated probabilities promoted. The seven-year framework remains canonical.

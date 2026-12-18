@@ -47,3 +47,7 @@ E and H denote expanded and baseline histories. A, B, C and L retain structured 
 ## Phase 5B.2
 
 The [frozen protocol](../configs/phase5b2.md) compares 36 and 84 prior months on shared development observations and varies the training start separately. The [results](../reports/phase_5b2_historical_expansion.md) retain the three-year population for sensitivity analysis only. Neither rolling window replaces the canonical history rules. No calibration or promotion.
+
+## Phase 5B.3
+
+[Probability calibration](../reports/phase_5b3_probability_calibration.md) uses a single frozen training vintage in the experimental three-year population. Retain rankings for research. No calibrated probabilities promoted. The seven-year framework remains canonical.
