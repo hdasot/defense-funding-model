@@ -19,3 +19,7 @@ The Windows run uses one math thread per fit and 101 timed calls after five warm
 Fixed pooled refined text fit and transform took 5.89 s. Shared blocks are charged on their first use. Fit excludes block construction. Prepared latency includes imputation and scaling for dense Elastic Net, whereas sparse models use transformed matrices. Text columns add refinement and vectorization from masked strings. Replay raw columns start with in-memory award fields and repeat aggregation and masking (median preprocessing alone 1.53 ms). Both reuse numeric and contextual features. Batch throughput uses a full validation call. Replay also measures 1,000-row batches. Pipeline bytes include fitted transforms, classifier and use notice, excluding source, index and matrices. Compare cautiously across stages and machines. The scikit-learn environment warns that C will be deprecated. Preserve the pinned setup until a separately validated migration.
 
 The reported 232-second elapsed span is a filesystem timestamp estimate, from the successful source checkpoint to analysis completion. Screening and fitting overlapped. It excludes the earlier failed build, later audit, tests and report writing. Timing varies by machine. [Tables](../reports/phase_4c_tables.md).
+
+## Phase 5A
+
+The [nonlinear benchmark](phase_5a_benchmarking.md) distinguishes prepared estimator calls, pipeline calls, shared historical features and serialized storage. See the [tables](../reports/phase_5a_tables.md) for all four batch sizes.

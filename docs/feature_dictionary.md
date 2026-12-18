@@ -96,3 +96,7 @@ All fields are conditional retrospective proxies. See [methodology](research_tex
 ## Phase 4C additions
 
 See [fiscal and budget definitions](defense_funding_methodology.md) and [peer, activity and text definitions](dynamic_peer_methodology.md). The as-of calendar, growth panels, mapped fractions and peer features live in the versioned local features.json aligned to 4A development ordinals. Only explicitly registered columns enter models. There are no new target-derived predictors.
+
+## Phase 5A
+
+[Input sets A through E](nonlinear_modeling_methodology.md) reuse the 4A development histories, 4B training-only SVD25 and 4C historical reference bank. Feature order and training-only component levels are stored with each local pipeline.

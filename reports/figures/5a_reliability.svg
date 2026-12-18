@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 485"><title>Reliability by estimator</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#173049">
+<text x="25" y="34" font-size="24" fill="#173049">Reliability by estimator</text>
+<text x="25" y="60" font-size="16" fill="#173049">Retrospective development   /   Horizontal predicted probability, vertical observed rate. Bin counts in tables.</text>
+<text x="72" y="101" font-size="18" fill="#173049">Forests and additive model</text>
+<text x="18" y="405" font-size="14" fill="#173049">0.000</text>
+<path d="M72 400h427" stroke="#d5dee6"/>
+<text x="18" y="340" font-size="14" fill="#173049">0.250</text>
+<path d="M72 335h427" stroke="#d5dee6"/>
+<text x="18" y="275" font-size="14" fill="#173049">0.500</text>
+<path d="M72 270h427" stroke="#d5dee6"/>
+<text x="18" y="210" font-size="14" fill="#173049">0.750</text>
+<path d="M72 205h427" stroke="#d5dee6"/>
+<text x="18" y="145" font-size="14" fill="#173049">1.000</text>
+<path d="M72 140h427" stroke="#d5dee6"/>
+<text x="72" y="465" font-size="13" fill="#07695e">M20</text>
+<circle cx="190.62078977774792" cy="400.0" r="3" fill="#07695e"/>
+<circle cx="230.90510389812619" cy="280.1418439716312" r="3" fill="#07695e"/>
+<circle cx="268.07314614086465" cy="294.92227979274617" r="3" fill="#07695e"/>
+<circle cx="301.39514761995923" cy="266.48648648648657" r="3" fill="#07695e"/>
+<circle cx="343.82180057201293" cy="223.3962264150944" r="3" fill="#07695e"/>
+<circle cx="377.32948481488256" cy="226.66666666666669" r="3" fill="#07695e"/>
+<polyline points="190.62,400.00 230.91,280.14 268.07,294.92 301.40,266.49 343.82,223.40 377.33,226.67" stroke="#07695e" stroke-width="2.2" fill="none"/>
+<text x="142" y="465" font-size="13" fill="#be521e">M21</text>
+<circle cx="230.0335440622115" cy="302.5" r="3" fill="#be521e"/>
+<circle cx="268.96814425886873" cy="284.2335766423358" r="3" fill="#be521e"/>
+<circle cx="302.40443246806456" cy="255.08196721311478" r="3" fill="#be521e"/>
+<circle cx="334.1478903641759" cy="240.00000000000003" r="3" fill="#be521e"/>
+<polyline points="230.03,302.50 268.97,284.23 302.40,255.08 334.15,240.00" stroke="#be521e" stroke-width="2.2" fill="none"/>
+<text x="212" y="465" font-size="13" fill="#3155aa">M25</text>
+<circle cx="107.71816624919312" cy="236.2962962962964" r="3" fill="#3155aa"/>
+<circle cx="131.65734897385676" cy="270.00000000000006" r="3" fill="#3155aa"/>
+<circle cx="165.06218834379362" cy="297.3684210526316" r="3" fill="#3155aa"/>
+<circle cx="224.92936491559905" cy="307.14285714285717" r="3" fill="#3155aa"/>
+<circle cx="270.4057977744811" cy="376.3636363636364" r="3" fill="#3155aa"/>
+<circle cx="311.571822561576" cy="305.30864197530866" r="3" fill="#3155aa"/>
+<circle cx="342.99893646929814" cy="294.07407407407413" r="3" fill="#3155aa"/>
+<circle cx="387.2746617174472" cy="193.52941176470586" r="3" fill="#3155aa"/>
+<circle cx="441.70502438299127" cy="226.6666666666667" r="3" fill="#3155aa"/>
+<circle cx="457.16136621884783" cy="400.0" r="3" fill="#3155aa"/>
+<polyline points="107.72,236.30 131.66,270.00 165.06,297.37 224.93,307.14 270.41,376.36 311.57,305.31 343.00,294.07 387.27,193.53 441.71,226.67 457.16,400.00" stroke="#3155aa" stroke-width="2.2" fill="none"/>
+<text x="282" y="465" font-size="13" fill="#92357a">Ideal</text>
+<circle cx="72" cy="400.0" r="3" fill="#92357a"/>
+<circle cx="499" cy="140.0" r="3" fill="#92357a"/>
+<polyline points="72.00,400.00 499.00,140.00" stroke="#92357a" stroke-width="2.2" fill="none"/>
+<text x="66.0" y="429" font-size="14" fill="#173049">0.0</text>
+<text x="172.75" y="429" font-size="14" fill="#173049">0.25</text>
+<text x="279.5" y="429" font-size="14" fill="#173049">0.5</text>
+<text x="386.25" y="429" font-size="14" fill="#173049">0.75</text>
+<text x="493.0" y="429" font-size="14" fill="#173049">1.0</text>
+<text x="607" y="101" font-size="18" fill="#173049">Boosting</text>
+<text x="553" y="405" font-size="14" fill="#173049">0.000</text>
+<path d="M607 400h427" stroke="#d5dee6"/>
+<text x="553" y="340" font-size="14" fill="#173049">0.250</text>
+<path d="M607 335h427" stroke="#d5dee6"/>
+<text x="553" y="275" font-size="14" fill="#173049">0.500</text>
+<path d="M607 270h427" stroke="#d5dee6"/>
+<text x="553" y="210" font-size="14" fill="#173049">0.750</text>
+<path d="M607 205h427" stroke="#d5dee6"/>
+<text x="553" y="145" font-size="14" fill="#173049">1.000</text>
+<path d="M607 140h427" stroke="#d5dee6"/>
+<text x="607" y="465" font-size="13" fill="#07695e">M22</text>
+<circle cx="720.7638535843506" cy="261.52173913043475" r="3" fill="#07695e"/>
+<circle cx="766.4266829871237" cy="339.5348837209302" r="3" fill="#07695e"/>
+<circle cx="799.6942289511468" cy="296.504854368932" r="3" fill="#07695e"/>
+<circle cx="838.6181609257847" cy="282.4203821656051" r="3" fill="#07695e"/>
+<circle cx="878.2009916747666" cy="224.1176470588235" r="3" fill="#07695e"/>
+<circle cx="913.5990535879419" cy="140.0" r="3" fill="#07695e"/>
+<polyline points="720.76,261.52 766.43,339.53 799.69,296.50 838.62,282.42 878.20,224.12 913.60,140.00" stroke="#07695e" stroke-width="2.2" fill="none"/>
+<text x="677" y="465" font-size="13" fill="#be521e">M23</text>
+<circle cx="725.740777734365" cy="262.972972972973" r="3" fill="#be521e"/>
+<circle cx="759.4384128327171" cy="280.83333333333337" r="3" fill="#be521e"/>
+<circle cx="795.0718314124673" cy="320.9803921568627" r="3" fill="#be521e"/>
+<circle cx="839.9857905041965" cy="273.757225433526" r="3" fill="#be521e"/>
+<circle cx="878.3621445894241" cy="246.55737704918027" r="3" fill="#be521e"/>
+<circle cx="919.6811671257018" cy="140.0000000000001" r="3" fill="#be521e"/>
+<polyline points="725.74,262.97 759.44,280.83 795.07,320.98 839.99,273.76 878.36,246.56 919.68,140.00" stroke="#be521e" stroke-width="2.2" fill="none"/>
+<text x="747" y="465" font-size="13" fill="#3155aa">M24</text>
+<circle cx="724.0580204603161" cy="272.3636363636364" r="3" fill="#3155aa"/>
+<circle cx="758.9328108026264" cy="290.68181818181824" r="3" fill="#3155aa"/>
+<circle cx="794.1871982188349" cy="306.7391304347826" r="3" fill="#3155aa"/>
+<circle cx="840.9058709772326" cy="277.64705882352945" r="3" fill="#3155aa"/>
+<circle cx="879.1658128382687" cy="231.76470588235293" r="3" fill="#3155aa"/>
+<circle cx="915.3440452023215" cy="139.99999999999994" r="3" fill="#3155aa"/>
+<polyline points="724.06,272.36 758.93,290.68 794.19,306.74 840.91,277.65 879.17,231.76 915.34,140.00" stroke="#3155aa" stroke-width="2.2" fill="none"/>
+<text x="817" y="465" font-size="13" fill="#92357a">Ideal</text>
+<circle cx="607" cy="400.0" r="3" fill="#92357a"/>
+<circle cx="1034" cy="140.0" r="3" fill="#92357a"/>
+<polyline points="607.00,400.00 1034.00,140.00" stroke="#92357a" stroke-width="2.2" fill="none"/>
+<text x="601.0" y="429" font-size="14" fill="#173049">0.0</text>
+<text x="707.75" y="429" font-size="14" fill="#173049">0.25</text>
+<text x="814.5" y="429" font-size="14" fill="#173049">0.5</text>
+<text x="921.25" y="429" font-size="14" fill="#173049">0.75</text>
+<text x="1028.0" y="429" font-size="14" fill="#173049">1.0</text>
+</g></svg>

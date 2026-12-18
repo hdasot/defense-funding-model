@@ -2,7 +2,7 @@
 
 Estimate the probability that a company receiving Defense SBIR Phase I funding has any subsequent publicly recorded standard Defense SBIR Phase II award within 24 calendar months. The company can receive the award through any component or project. A funding event does not establish commercial success.
 
-**Phase 4C | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
+**Phase 5A | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
 
 The original project-level extension required proving specific predecessor relationships that public documents rarely identified. Preserve the [original feasibility assessment](reports/data_feasibility_report.md) and earlier matching work for research. Those screens are not needed to build the current target.
 
@@ -146,3 +146,19 @@ python -m unittest discover -s tests
 ```
 
 The replay reads only trusted, locally created model binaries. Retain the exact input versions and line endings for cache reuse. Do not import external pickle files. Keep artifacts/4c and data local. The reserved chronological test remains sealed.
+
+## Phase 5A | Retrospective nonlinear comparisons
+
+Read the [decision report](reports/phase_5a_nonlinear_modeling.md), [tables](reports/phase_5a_tables.md), [methodology](docs/nonlinear_modeling_methodology.md) and [benchmark scope](docs/phase_5a_benchmarking.md). No calibration or model promotion.
+
+Use the existing verified 4A through 4C caches and trusted binaries. For a separate 5A environment use Python 3.12 and requirements-phase5a.txt instead of merging the earlier SciPy pin. From the repository root with the environment active run these commands in order.
+
+```powershell
+python -m src.models.nonlinear_data
+python -m src.models.nonlinear
+python -m src.models.nonlinear_eval policy
+python -m src.models.nonlinear_eval
+python -m src.models.nonlinear_audit
+python -m src.models.nonlinear_report
+python -m unittest discover -s tests
+```

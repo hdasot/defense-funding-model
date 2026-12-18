@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 485"><title>Performance through time</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#173049">
+<text x="25" y="34" font-size="24" fill="#173049">Performance through time</text>
+<text x="25" y="60" font-size="16" fill="#173049">Retrospective development   /   0 = 2016, 0.5 = 2017, 1 = 2018</text>
+<text x="72" y="101" font-size="18" fill="#173049">Brier</text>
+<text x="18" y="405" font-size="14" fill="#173049">0.180</text>
+<path d="M72 400h427" stroke="#d5dee6"/>
+<text x="18" y="340" font-size="14" fill="#173049">0.220</text>
+<path d="M72 335h427" stroke="#d5dee6"/>
+<text x="18" y="275" font-size="14" fill="#173049">0.260</text>
+<path d="M72 270h427" stroke="#d5dee6"/>
+<text x="18" y="210" font-size="14" fill="#173049">0.300</text>
+<path d="M72 205h427" stroke="#d5dee6"/>
+<text x="18" y="145" font-size="14" fill="#173049">0.340</text>
+<path d="M72 140h427" stroke="#d5dee6"/>
+<text x="72" y="465" font-size="13" fill="#07695e">M20</text>
+<circle cx="72.0" cy="349.1786143661275" r="3" fill="#07695e"/>
+<circle cx="285.5" cy="332.5565261075737" r="3" fill="#07695e"/>
+<circle cx="499.0" cy="261.8258234260619" r="3" fill="#07695e"/>
+<polyline points="72.00,349.18 285.50,332.56 499.00,261.83" stroke="#07695e" stroke-width="2.2" fill="none"/>
+<text x="142" y="465" font-size="13" fill="#be521e">M21</text>
+<circle cx="72.0" cy="348.91125359560436" r="3" fill="#be521e"/>
+<circle cx="285.5" cy="313.08933275092573" r="3" fill="#be521e"/>
+<circle cx="499.0" cy="271.39883585304824" r="3" fill="#be521e"/>
+<polyline points="72.00,348.91 285.50,313.09 499.00,271.40" stroke="#be521e" stroke-width="2.2" fill="none"/>
+<text x="212" y="465" font-size="13" fill="#3155aa">M22</text>
+<circle cx="72.0" cy="340.49757336968776" r="3" fill="#3155aa"/>
+<circle cx="285.5" cy="334.15338876590044" r="3" fill="#3155aa"/>
+<circle cx="499.0" cy="237.61624841458695" r="3" fill="#3155aa"/>
+<polyline points="72.00,340.50 285.50,334.15 499.00,237.62" stroke="#3155aa" stroke-width="2.2" fill="none"/>
+<text x="282" y="465" font-size="13" fill="#92357a">M23</text>
+<circle cx="72.0" cy="349.4711919182895" r="3" fill="#92357a"/>
+<circle cx="285.5" cy="325.1640149531586" r="3" fill="#92357a"/>
+<circle cx="499.0" cy="234.49343599990897" r="3" fill="#92357a"/>
+<polyline points="72.00,349.47 285.50,325.16 499.00,234.49" stroke="#92357a" stroke-width="2.2" fill="none"/>
+<text x="352" y="465" font-size="13" fill="#665523">M24</text>
+<circle cx="72.0" cy="352.0523756558636" r="3" fill="#665523"/>
+<circle cx="285.5" cy="329.5812700953464" r="3" fill="#665523"/>
+<circle cx="499.0" cy="230.45484332817364" r="3" fill="#665523"/>
+<polyline points="72.00,352.05 285.50,329.58 499.00,230.45" stroke="#665523" stroke-width="2.2" fill="none"/>
+<text x="422" y="465" font-size="13" fill="#39778d">M25</text>
+<circle cx="72.0" cy="352.41807434019563" r="3" fill="#39778d"/>
+<circle cx="285.5" cy="301.1776224429823" r="3" fill="#39778d"/>
+<circle cx="499.0" cy="178.19360483080803" r="3" fill="#39778d"/>
+<polyline points="72.00,352.42 285.50,301.18 499.00,178.19" stroke="#39778d" stroke-width="2.2" fill="none"/>
+<text x="66.0" y="429" font-size="14" fill="#173049">0.0</text>
+<text x="172.75" y="429" font-size="14" fill="#173049">0.25</text>
+<text x="279.5" y="429" font-size="14" fill="#173049">0.5</text>
+<text x="386.25" y="429" font-size="14" fill="#173049">0.75</text>
+<text x="493.0" y="429" font-size="14" fill="#173049">1.0</text>
+<text x="607" y="101" font-size="18" fill="#173049">Top-decile lift</text>
+<text x="553" y="405" font-size="14" fill="#173049">0.000</text>
+<path d="M607 400h427" stroke="#d5dee6"/>
+<text x="553" y="340" font-size="14" fill="#173049">0.550</text>
+<path d="M607 335h427" stroke="#d5dee6"/>
+<text x="553" y="275" font-size="14" fill="#173049">1.100</text>
+<path d="M607 270h427" stroke="#d5dee6"/>
+<text x="553" y="210" font-size="14" fill="#173049">1.650</text>
+<path d="M607 205h427" stroke="#d5dee6"/>
+<text x="553" y="145" font-size="14" fill="#173049">2.200</text>
+<path d="M607 140h427" stroke="#d5dee6"/>
+<text x="607" y="465" font-size="13" fill="#07695e">M20</text>
+<circle cx="607.0" cy="184.36273448773454" r="3" fill="#07695e"/>
+<circle cx="820.5" cy="207.94477513227517" r="3" fill="#07695e"/>
+<circle cx="1034.0" cy="337.6687635281385" r="3" fill="#07695e"/>
+<polyline points="607.00,184.36 820.50,207.94 1034.00,337.67" stroke="#07695e" stroke-width="2.2" fill="none"/>
+<text x="677" y="465" font-size="13" fill="#be521e">M21</text>
+<circle cx="607.0" cy="196.18091630591636" r="3" fill="#be521e"/>
+<circle cx="820.5" cy="252.233645983646" r="3" fill="#be521e"/>
+<circle cx="1034.0" cy="338.8412022005772" r="3" fill="#be521e"/>
+<polyline points="607.00,196.18 820.50,252.23 1034.00,338.84" stroke="#be521e" stroke-width="2.2" fill="none"/>
+<text x="747" y="465" font-size="13" fill="#3155aa">M22</text>
+<circle cx="607.0" cy="227.35137085137086" r="3" fill="#3155aa"/>
+<circle cx="820.5" cy="198.62388768638772" r="3" fill="#3155aa"/>
+<circle cx="1034.0" cy="332.2755456349206" r="3" fill="#3155aa"/>
+<polyline points="607.00,227.35 820.50,198.62 1034.00,332.28" stroke="#3155aa" stroke-width="2.2" fill="none"/>
+<text x="817" y="465" font-size="13" fill="#92357a">M23</text>
+<circle cx="607.0" cy="193.9485930735931" r="3" fill="#92357a"/>
+<circle cx="820.5" cy="215.3311387686388" r="3" fill="#92357a"/>
+<circle cx="1034.0" cy="337.6687635281385" r="3" fill="#92357a"/>
+<polyline points="607.00,193.95 820.50,215.33 1034.00,337.67" stroke="#92357a" stroke-width="2.2" fill="none"/>
+<text x="887" y="465" font-size="13" fill="#665523">M24</text>
+<circle cx="607.0" cy="170.31222943722946" r="3" fill="#665523"/>
+<circle cx="820.5" cy="207.94477513227517" r="3" fill="#665523"/>
+<circle cx="1034.0" cy="337.6687635281385" r="3" fill="#665523"/>
+<polyline points="607.00,170.31 820.50,207.94 1034.00,337.67" stroke="#665523" stroke-width="2.2" fill="none"/>
+<text x="957" y="465" font-size="13" fill="#39778d">M25</text>
+<circle cx="607.0" cy="216.2718253968254" r="3" fill="#39778d"/>
+<circle cx="820.5" cy="162.80588624338625" r="3" fill="#39778d"/>
+<circle cx="1034.0" cy="325.502988127069" r="3" fill="#39778d"/>
+<polyline points="607.00,216.27 820.50,162.81 1034.00,325.50" stroke="#39778d" stroke-width="2.2" fill="none"/>
+<text x="601.0" y="429" font-size="14" fill="#173049">0.0</text>
+<text x="707.75" y="429" font-size="14" fill="#173049">0.25</text>
+<text x="814.5" y="429" font-size="14" fill="#173049">0.5</text>
+<text x="921.25" y="429" font-size="14" fill="#173049">0.75</text>
+<text x="1028.0" y="429" font-size="14" fill="#173049">1.0</text>
+</g></svg>

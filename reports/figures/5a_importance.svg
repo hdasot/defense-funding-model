@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 300"><title>Brier increase after joint permutation</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" font-size="15" fill="#183348">
+<text x="24" y="34" font-size="23">Brier increase after joint permutation</text>
+<text x="24" y="61">Retrospective development   /   Fixed assessment 2017-18</text>
+<text x="24" y="121">calendar</text>
+<text x="24" y="155">history</text>
+<text x="24" y="189">award</text>
+<text x="24" y="223">peers</text>
+<text x="24" y="257">component</text>
+<text x="165" y="92" font-weight="bold">M20</text>
+<rect x="267.95537409226046" y="108" width="52.04462590773955" height="15" fill="#b54a25"/>
+<text x="490" y="121">-0.0020</text>
+<rect x="320" y="142" width="1.3065177565253772" height="15" fill="#086960"/>
+<text x="490" y="155">0.0001</text>
+<rect x="320" y="176" width="58.26974016853457" height="15" fill="#086960"/>
+<text x="490" y="189">0.0022</text>
+<rect x="320" y="210" width="155.0" height="15" fill="#086960"/>
+<text x="490" y="223">0.0059</text>
+<rect x="320" y="244" width="66.04718651156746" height="15" fill="#086960"/>
+<text x="490" y="257">0.0025</text>
+<text x="615" y="92" font-weight="bold">M22</text>
+<rect x="715.7731715284103" y="108" width="54.22682847158971" height="15" fill="#b54a25"/>
+<text x="940" y="121">-0.0012</text>
+<rect x="770" y="142" width="28.336057040182645" height="15" fill="#335ca0"/>
+<text x="940" y="155">0.0006</text>
+<rect x="770" y="176" width="155.0" height="15" fill="#335ca0"/>
+<text x="940" y="189">0.0034</text>
+<rect x="770" y="210" width="62.22166866081504" height="15" fill="#335ca0"/>
+<text x="940" y="223">0.0014</text>
+<rect x="770" y="244" width="2.5010054794685277" height="15" fill="#335ca0"/>
+<text x="940" y="257">0.0001</text>
+</g></svg>
