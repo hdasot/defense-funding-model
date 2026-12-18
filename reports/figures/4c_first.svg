@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 591" role="img"><title>First eligible emerging recipients</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#142e48">
+<text x="24" y="33" font-size="23" font-weight="700">First eligible emerging recipients</text>
+<text x="24" y="59" font-size="15" font-weight="400">Fixed development | 465 firms, 219 events | M15 uses retrospective budgets</text>
+<text x="24" y="121" font-size="15" font-weight="600">M5</text>
+<text x="24" y="156" font-size="15" font-weight="600">M9</text>
+<text x="24" y="191" font-size="15" font-weight="600">M10</text>
+<text x="24" y="226" font-size="15" font-weight="600">M11</text>
+<text x="24" y="261" font-size="15" font-weight="600">M14</text>
+<text x="24" y="296" font-size="15" font-weight="600">M15</text>
+<text x="24" y="331" font-size="15" font-weight="600">M16</text>
+<text x="24" y="366" font-size="15" font-weight="600">M17</text>
+<text x="24" y="401" font-size="15" font-weight="600">M18</text>
+<text x="24" y="436" font-size="15" font-weight="600">M19</text>
+<text x="24" y="471" font-size="15" font-weight="600">M19first</text>
+<text x="24" y="506" font-size="15" font-weight="600">Position</text>
+<text x="24" y="541" font-size="15" font-weight="600">NoTiming</text>
+<text x="195" y="90" font-size="15" font-weight="700">Brier score (lower is better)</text>
+<rect x="195" y="108" width="201.3853267074583" height="15" fill="#096c68"/>
+<text x="503" y="121" font-size="15" font-weight="400">0.2468</text>
+<rect x="195" y="143" width="207.04574590330157" height="15" fill="#096c68"/>
+<text x="503" y="156" font-size="15" font-weight="400">0.2537</text>
+<rect x="195" y="178" width="229.75904804874017" height="15" fill="#096c68"/>
+<text x="503" y="191" font-size="15" font-weight="400">0.2815</text>
+<rect x="195" y="213" width="207.56863199277925" height="15" fill="#096c68"/>
+<text x="503" y="226" font-size="15" font-weight="400">0.2544</text>
+<rect x="195" y="248" width="201.17739275133735" height="15" fill="#096c68"/>
+<text x="503" y="261" font-size="15" font-weight="400">0.2465</text>
+<rect x="195" y="283" width="203.31278407551548" height="15" fill="#096c68"/>
+<text x="503" y="296" font-size="15" font-weight="400">0.2491</text>
+<rect x="195" y="318" width="207.09605618120727" height="15" fill="#096c68"/>
+<text x="503" y="331" font-size="15" font-weight="400">0.2538</text>
+<rect x="195" y="353" width="230.05850098027543" height="15" fill="#096c68"/>
+<text x="503" y="366" font-size="15" font-weight="400">0.2819</text>
+<rect x="195" y="388" width="295.0" height="15" fill="#096c68"/>
+<text x="503" y="401" font-size="15" font-weight="400">0.3615</text>
+<rect x="195" y="423" width="253.99810034702182" height="15" fill="#096c68"/>
+<text x="503" y="436" font-size="15" font-weight="400">0.3112</text>
+<rect x="195" y="458" width="250.78049846674094" height="15" fill="#096c68"/>
+<text x="503" y="471" font-size="15" font-weight="400">0.3073</text>
+<rect x="195" y="493" width="217.22846377829356" height="15" fill="#096c68"/>
+<text x="503" y="506" font-size="15" font-weight="400">0.2662</text>
+<rect x="195" y="528" width="216.12484979636866" height="15" fill="#096c68"/>
+<text x="503" y="541" font-size="15" font-weight="400">0.2648</text>
+<text x="615" y="90" font-size="15" font-weight="700">ROC area</text>
+<rect x="615" y="108" width="252.67747914735864" height="15" fill="#34599a"/>
+<text x="923" y="121" font-size="15" font-weight="400">0.5146</text>
+<rect x="615" y="143" width="289.73702502316945" height="15" fill="#34599a"/>
+<text x="923" y="156" font-size="15" font-weight="400">0.5901</text>
+<rect x="615" y="178" width="279.11538461538464" height="15" fill="#34599a"/>
+<text x="923" y="191" font-size="15" font-weight="400">0.5685</text>
+<rect x="615" y="213" width="275.73432190299656" height="15" fill="#34599a"/>
+<text x="923" y="226" font-size="15" font-weight="400">0.5616</text>
+<rect x="615" y="248" width="272.8818350324374" height="15" fill="#34599a"/>
+<text x="923" y="261" font-size="15" font-weight="400">0.5558</text>
+<rect x="615" y="283" width="229.766450417053" height="15" fill="#34599a"/>
+<text x="923" y="296" font-size="15" font-weight="400">0.468</text>
+<rect x="615" y="318" width="278.11291319122637" height="15" fill="#34599a"/>
+<text x="923" y="331" font-size="15" font-weight="400">0.5665</text>
+<rect x="615" y="353" width="276.709453197405" height="15" fill="#34599a"/>
+<text x="923" y="366" font-size="15" font-weight="400">0.5636</text>
+<rect x="615" y="388" width="288.14674080939136" height="15" fill="#34599a"/>
+<text x="923" y="401" font-size="15" font-weight="400">0.5869</text>
+<rect x="615" y="423" width="276.9190608588198" height="15" fill="#34599a"/>
+<text x="923" y="436" font-size="15" font-weight="400">0.564</text>
+<rect x="615" y="458" width="273.3192771084337" height="15" fill="#34599a"/>
+<text x="923" y="471" font-size="15" font-weight="400">0.5567</text>
+<rect x="615" y="493" width="295.0" height="15" fill="#34599a"/>
+<text x="923" y="506" font-size="15" font-weight="400">0.6008</text>
+<rect x="615" y="528" width="293.25023169601474" height="15" fill="#34599a"/>
+<text x="923" y="541" font-size="15" font-weight="400">0.5973</text>
+</g></svg>

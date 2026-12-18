@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 591" role="img"><title>Probability calibration</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#142e48">
+<text x="24" y="33" font-size="23" font-weight="700">Probability calibration</text>
+<text x="24" y="59" font-size="15" font-weight="400">First appearance | observed rate 0.471 | slope target 1, mean error target 0</text>
+<text x="24" y="121" font-size="15" font-weight="600">M5</text>
+<text x="24" y="156" font-size="15" font-weight="600">M9</text>
+<text x="24" y="191" font-size="15" font-weight="600">M10</text>
+<text x="24" y="226" font-size="15" font-weight="600">M11</text>
+<text x="24" y="261" font-size="15" font-weight="600">M14</text>
+<text x="24" y="296" font-size="15" font-weight="600">M15</text>
+<text x="24" y="331" font-size="15" font-weight="600">M16</text>
+<text x="24" y="366" font-size="15" font-weight="600">M17</text>
+<text x="24" y="401" font-size="15" font-weight="600">M18</text>
+<text x="24" y="436" font-size="15" font-weight="600">M19</text>
+<text x="24" y="471" font-size="15" font-weight="600">M19first</text>
+<text x="24" y="506" font-size="15" font-weight="600">Position</text>
+<text x="24" y="541" font-size="15" font-weight="600">NoTiming</text>
+<text x="195" y="90" font-size="15" font-weight="700">Mean predicted minus observed</text>
+<rect x="345" y="108" width="16.566956062289563" height="15" fill="#096c68"/>
+<text x="503" y="121" font-size="15" font-weight="400">0.0296</text>
+<path d="M345 104v23" stroke="#132f45"/>
+<rect x="345" y="143" width="56.912147850436824" height="15" fill="#096c68"/>
+<text x="503" y="156" font-size="15" font-weight="400">0.1016</text>
+<path d="M345 139v23" stroke="#132f45"/>
+<rect x="345" y="178" width="46.09615882203621" height="15" fill="#096c68"/>
+<text x="503" y="191" font-size="15" font-weight="400">0.0823</text>
+<path d="M345 174v23" stroke="#132f45"/>
+<rect x="345" y="213" width="53.658608921043786" height="15" fill="#096c68"/>
+<text x="503" y="226" font-size="15" font-weight="400">0.0958</text>
+<path d="M345 209v23" stroke="#132f45"/>
+<rect x="345" y="248" width="16.700078087600627" height="15" fill="#096c68"/>
+<text x="503" y="261" font-size="15" font-weight="400">0.0298</text>
+<path d="M345 244v23" stroke="#132f45"/>
+<rect x="331.37075580038874" y="283" width="13.629244199611248" height="15" fill="#aa4928"/>
+<text x="503" y="296" font-size="15" font-weight="400">-0.0243</text>
+<path d="M345 279v23" stroke="#132f45"/>
+<rect x="345" y="318" width="53.3264972822945" height="15" fill="#096c68"/>
+<text x="503" y="331" font-size="15" font-weight="400">0.0952</text>
+<path d="M345 314v23" stroke="#132f45"/>
+<rect x="345" y="353" width="44.89272061098856" height="15" fill="#096c68"/>
+<text x="503" y="366" font-size="15" font-weight="400">0.0802</text>
+<path d="M345 349v23" stroke="#132f45"/>
+<rect x="345" y="388" width="146.0" height="15" fill="#096c68"/>
+<text x="503" y="401" font-size="15" font-weight="400">0.2608</text>
+<path d="M345 384v23" stroke="#132f45"/>
+<rect x="345" y="423" width="52.04436995125475" height="15" fill="#096c68"/>
+<text x="503" y="436" font-size="15" font-weight="400">0.093</text>
+<path d="M345 419v23" stroke="#132f45"/>
+<rect x="345" y="458" width="41.96506217182849" height="15" fill="#096c68"/>
+<text x="503" y="471" font-size="15" font-weight="400">0.075</text>
+<path d="M345 454v23" stroke="#132f45"/>
+<rect x="345" y="493" width="13.12980388093295" height="15" fill="#096c68"/>
+<text x="503" y="506" font-size="15" font-weight="400">0.0235</text>
+<path d="M345 489v23" stroke="#132f45"/>
+<rect x="345" y="528" width="5.480445091136748" height="15" fill="#096c68"/>
+<text x="503" y="541" font-size="15" font-weight="400">0.0098</text>
+<path d="M345 524v23" stroke="#132f45"/>
+<text x="615" y="90" font-size="15" font-weight="700">Logistic calibration slope</text>
+<rect x="615" y="108" width="254.8658786034142" height="15" fill="#34599a"/>
+<text x="923" y="121" font-size="15" font-weight="400">2.2946</text>
+<rect x="615" y="143" width="148.31302008041985" height="15" fill="#34599a"/>
+<text x="923" y="156" font-size="15" font-weight="400">1.3353</text>
+<rect x="615" y="178" width="11.01148939860432" height="15" fill="#34599a"/>
+<text x="923" y="191" font-size="15" font-weight="400">0.0991</text>
+<rect x="615" y="213" width="92.60223610250638" height="15" fill="#34599a"/>
+<text x="923" y="226" font-size="15" font-weight="400">0.8337</text>
+<rect x="615" y="248" width="295.0" height="15" fill="#34599a"/>
+<text x="923" y="261" font-size="15" font-weight="400">2.6559</text>
+<rect x="615" y="283" width="81.03407663008413" height="15" fill="#34599a"/>
+<text x="923" y="296" font-size="15" font-weight="400">0.7296</text>
+<rect x="615" y="318" width="96.11623868845443" height="15" fill="#34599a"/>
+<text x="923" y="331" font-size="15" font-weight="400">0.8654</text>
+<rect x="615" y="353" width="9.96994427310342" height="15" fill="#34599a"/>
+<text x="923" y="366" font-size="15" font-weight="400">0.0898</text>
+<rect x="615" y="388" width="10.40846375382709" height="15" fill="#34599a"/>
+<text x="923" y="401" font-size="15" font-weight="400">0.0937</text>
+<rect x="615" y="423" width="6.106744105059671" height="15" fill="#34599a"/>
+<text x="923" y="436" font-size="15" font-weight="400">0.055</text>
+<rect x="615" y="458" width="4.546134402055932" height="15" fill="#34599a"/>
+<text x="923" y="471" font-size="15" font-weight="400">0.0409</text>
+<rect x="615" y="493" width="19.130809949234497" height="15" fill="#34599a"/>
+<text x="923" y="506" font-size="15" font-weight="400">0.1722</text>
+<rect x="615" y="528" width="19.555862568447694" height="15" fill="#34599a"/>
+<text x="923" y="541" font-size="15" font-weight="400">0.1761</text>
+</g></svg>

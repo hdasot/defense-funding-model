@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 451" role="img"><title>Screening performance and latency</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#142e48">
+<text x="24" y="33" font-size="23" font-weight="700">Screening performance and latency</text>
+<text x="24" y="59" font-size="15" font-weight="400">Fixed development | cached model inputs | timing excludes historical bank construction</text>
+<text x="24" y="121" font-size="15" font-weight="600">M14</text>
+<text x="24" y="156" font-size="15" font-weight="600">M15</text>
+<text x="24" y="191" font-size="15" font-weight="600">M16</text>
+<text x="24" y="226" font-size="15" font-weight="600">M17</text>
+<text x="24" y="261" font-size="15" font-weight="600">M18</text>
+<text x="24" y="296" font-size="15" font-weight="600">M19</text>
+<text x="24" y="331" font-size="15" font-weight="600">M19first</text>
+<text x="24" y="366" font-size="15" font-weight="600">Position</text>
+<text x="24" y="401" font-size="15" font-weight="600">NoTiming</text>
+<text x="195" y="90" font-size="15" font-weight="700">Monthly lift</text>
+<rect x="195" y="108" width="212.60342348153955" height="15" fill="#096c68"/>
+<text x="503" y="121" font-size="15" font-weight="400">1.0786</text>
+<rect x="195" y="143" width="194.49365364495486" height="15" fill="#096c68"/>
+<text x="503" y="156" font-size="15" font-weight="400">0.9867</text>
+<rect x="195" y="178" width="226.85803414318838" height="15" fill="#096c68"/>
+<text x="503" y="191" font-size="15" font-weight="400">1.1509</text>
+<rect x="195" y="213" width="249.7304906481984" height="15" fill="#096c68"/>
+<text x="503" y="226" font-size="15" font-weight="400">1.2669</text>
+<rect x="195" y="248" width="269.5253087718007" height="15" fill="#096c68"/>
+<text x="503" y="261" font-size="15" font-weight="400">1.3674</text>
+<rect x="195" y="283" width="254.08592913344057" height="15" fill="#096c68"/>
+<text x="503" y="296" font-size="15" font-weight="400">1.289</text>
+<rect x="195" y="318" width="249.4157675791701" height="15" fill="#096c68"/>
+<text x="503" y="331" font-size="15" font-weight="400">1.2653</text>
+<rect x="195" y="353" width="295.0" height="15" fill="#096c68"/>
+<text x="503" y="366" font-size="15" font-weight="400">1.4966</text>
+<rect x="195" y="388" width="286.7099599910024" height="15" fill="#096c68"/>
+<text x="503" y="401" font-size="15" font-weight="400">1.4545</text>
+<text x="615" y="90" font-size="15" font-weight="700">Median milliseconds per origin</text>
+<rect x="615" y="108" width="295.0" height="15" fill="#34599a"/>
+<text x="923" y="121" font-size="15" font-weight="400">16.2538</text>
+<rect x="615" y="143" width="282.9958588180314" height="15" fill="#34599a"/>
+<text x="923" y="156" font-size="15" font-weight="400">15.5924</text>
+<rect x="615" y="178" width="3.6934447267076886" height="15" fill="#34599a"/>
+<text x="923" y="191" font-size="15" font-weight="400">0.2035</text>
+<rect x="615" y="213" width="3.5954319021564074" height="15" fill="#34599a"/>
+<text x="923" y="226" font-size="15" font-weight="400">0.1981</text>
+<rect x="615" y="248" width="3.8949047335050406" height="15" fill="#34599a"/>
+<text x="923" y="261" font-size="15" font-weight="400">0.2146</text>
+<rect x="615" y="283" width="6.067413882613003" height="15" fill="#34599a"/>
+<text x="923" y="296" font-size="15" font-weight="400">0.3343</text>
+<rect x="615" y="318" width="3.4121258616551797" height="15" fill="#34599a"/>
+<text x="923" y="331" font-size="15" font-weight="400">0.188</text>
+<rect x="615" y="353" width="3.7351870169947263" height="15" fill="#34599a"/>
+<text x="923" y="366" font-size="15" font-weight="400">0.2058</text>
+<rect x="615" y="388" width="3.3050445055230133" height="15" fill="#34599a"/>
+<text x="923" y="401" font-size="15" font-weight="400">0.1821</text>
+</g></svg>

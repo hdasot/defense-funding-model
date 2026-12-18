@@ -2,7 +2,7 @@
 
 Estimate the probability that a company receiving Defense SBIR Phase I funding has any subsequent publicly recorded standard Defense SBIR Phase II award within 24 calendar months. The company can receive the award through any component or project. A funding event does not establish commercial success.
 
-**Phase 4B | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
+**Phase 4C | Retrospective research only.** The [target report](reports/phase_2c_target_construction.md) documents 14,720 exploratory company-months and the distinction between event proxies and true operational forecasts. Statistical models are restricted to development. No operational forecasts or schedules exist.
 
 The original project-level extension required proving specific predecessor relationships that public documents rarely identified. Preserve the [original feasibility assessment](reports/data_feasibility_report.md) and earlier matching work for research. Those screens are not needed to build the current target.
 
@@ -127,3 +127,22 @@ See the [feasibility decision](reports/phase_2b_feasibility_report.md) and [pilo
 These commands rerun development comparisons and blinded selection only. The original search results and leads.json remain local. The workbook generator requires the optional requirements-review.txt dependency and local leads.json containing case, url, date and note entries from the pilot log. Run python -m src.review_book in that environment. It refuses to overwrite a review copy. Never publish keys, private working files or completed reviews.
 
 See [local monthly refresh](docs/snapshot_versioning.md) for the manually executed snapshot commands. No scheduled work or production approval.
+
+## Phase 4C | Dynamic historical references and Defense funding
+
+Read the [decision report](reports/phase_4c_defense_funding.md), [aggregate tables](reports/phase_4c_tables.md) and [frozen plan](configs/phase4c.md). The evidence supports further controlled research. No model has been promoted.
+
+Use the existing environment and verified 4A and 4B development caches, the same local award snapshot and CPIAUCNS vintage. Place the two supplied extracts under data/external/4c.1 using the names and hashes in the [input audit](docs/defense_funding_methodology.md). These inputs and prior caches are required for full reproduction. A fresh checkout alone lacks them. Run from the repository root in PowerShell using the activated virtual environment, without Python optimization. No new dependencies.
+
+```powershell
+python -m src.models.check_cache
+python -m src.features.dynamic_peers
+python -m src.models.phase4c
+python -m src.models.phase4c_policy
+python -m src.models.phase4c_stats
+python -m src.models.phase4c_audit
+python -m src.models.phase4c_report
+python -m unittest discover -s tests
+```
+
+The replay reads only trusted, locally created model binaries. Retain the exact input versions and line endings for cache reuse. Do not import external pickle files. Keep artifacts/4c and data local. The reserved chronological test remains sealed.

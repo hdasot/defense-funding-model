@@ -92,3 +92,7 @@ All fields are conditional retrospective proxies. See [methodology](research_tex
 |F5G|G0 and G1 count earlier documents and firms with similarity at least 0.2. Novelty is one minus maximum, omitted as redundant.|Unavailable index or query gives null. Funded activity only.|
 |F5H|G2 counts similar prior 12-month rows less previous 12 months.|Frozen bank can mechanically suppress counts. Experimental only.|
 |F5I|I gives smoothed mature top ten peer rate, supporting neighbor count and mature firm count.|30-month strict embargo and firm cap. Cold-start support is weak.|
+
+## Phase 4C additions
+
+See [fiscal and budget definitions](defense_funding_methodology.md) and [peer, activity and text definitions](dynamic_peer_methodology.md). The as-of calendar, growth panels, mapped fractions and peer features live in the versioned local features.json aligned to 4A development ordinals. Only explicitly registered columns enter models. There are no new target-derived predictors.

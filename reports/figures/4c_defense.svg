@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 346" role="img"><title>Incremental funding context</title>
+<rect width="100%" height="100%" fill="#f8fafc"/><g font-family="Arial,sans-serif" fill="#142e48">
+<text x="24" y="33" font-size="23" font-weight="700">Incremental funding context</text>
+<text x="24" y="59" font-size="15" font-weight="400">First model minus second | retrospective except M14 and M18 timing comparisons</text>
+<text x="24" y="121" font-size="15" font-weight="600">M14-M5</text>
+<text x="24" y="156" font-size="15" font-weight="600">M15-M5</text>
+<text x="24" y="191" font-size="15" font-weight="600">M15-National</text>
+<text x="24" y="226" font-size="15" font-weight="600">DeptBudget-Dept</text>
+<text x="24" y="261" font-size="15" font-weight="600">M18-NoTiming</text>
+<text x="24" y="296" font-size="15" font-weight="600">WithBudget-M18</text>
+<text x="195" y="90" font-size="15" font-weight="700">Brier change (negative better)</text>
+<rect x="344.6151087190923" y="108" width="0.3848912809076854" height="15" fill="#aa4928"/>
+<text x="503" y="121" font-size="15" font-weight="400">-0.0003</text>
+<path d="M345 104v23" stroke="#132f45"/>
+<rect x="345" y="143" width="3.5677748316148064" height="15" fill="#096c68"/>
+<text x="503" y="156" font-size="15" font-weight="400">0.0024</text>
+<path d="M345 139v23" stroke="#132f45"/>
+<rect x="345" y="178" width="4.359483585091896" height="15" fill="#096c68"/>
+<text x="503" y="191" font-size="15" font-weight="400">0.0029</text>
+<path d="M345 174v23" stroke="#132f45"/>
+<rect x="345" y="213" width="84.63738989210512" height="15" fill="#096c68"/>
+<text x="503" y="226" font-size="15" font-weight="400">0.056</text>
+<path d="M345 209v23" stroke="#132f45"/>
+<rect x="345" y="248" width="146.0" height="15" fill="#096c68"/>
+<text x="503" y="261" font-size="15" font-weight="400">0.0967</text>
+<path d="M345 244v23" stroke="#132f45"/>
+<rect x="335.546233138204" y="283" width="9.453766861796003" height="15" fill="#aa4928"/>
+<text x="503" y="296" font-size="15" font-weight="400">-0.0063</text>
+<path d="M345 279v23" stroke="#132f45"/>
+<text x="615" y="90" font-size="15" font-weight="700">Lift change (positive better)</text>
+<rect x="765" y="108" width="13.21546027818846" height="15" fill="#34599a"/>
+<text x="923" y="121" font-size="15" font-weight="400">0.0079</text>
+<path d="M765 104v23" stroke="#132f45"/>
+<rect x="624.355695397596" y="143" width="140.64430460240402" height="15" fill="#aa4928"/>
+<text x="923" y="156" font-size="15" font-weight="400">-0.084</text>
+<path d="M765 139v23" stroke="#132f45"/>
+<rect x="624.9850030298907" y="178" width="140.0149969701093" height="15" fill="#aa4928"/>
+<text x="923" y="191" font-size="15" font-weight="400">-0.0836</text>
+<path d="M765 174v23" stroke="#132f45"/>
+<rect x="746.8287421174908" y="213" width="18.17125788250913" height="15" fill="#aa4928"/>
+<text x="923" y="226" font-size="15" font-weight="400">-0.0109</text>
+<path d="M765 209v23" stroke="#132f45"/>
+<rect x="619.0" y="248" width="146.0" height="15" fill="#aa4928"/>
+<text x="923" y="261" font-size="15" font-weight="400">-0.0872</text>
+<path d="M765 244v23" stroke="#132f45"/>
+<rect x="765" y="283" width="139.55526053767008" height="15" fill="#34599a"/>
+<text x="923" y="296" font-size="15" font-weight="400">0.0833</text>
+<path d="M765 279v23" stroke="#132f45"/>
+</g></svg>
